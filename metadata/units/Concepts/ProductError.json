@@ -1,0 +1,15 @@
+{
+  "id": "ProductError",
+  "level": "Concepts",
+  "title": "ProductError",
+  "summary": "Starter interface for product formulas, Hamiltonian simulation, and open-system approximation.",
+  "domains": [
+    "simulation-open"
+  ],
+  "modules": [
+    {
+      "module": "QatlibQuantumSimulation.Concepts.ProductError.TwoStage",
+      "file": "QatlibQuantumSimulation/Concepts/ProductError/TwoStage.lean"
+    }
+  ]
+}

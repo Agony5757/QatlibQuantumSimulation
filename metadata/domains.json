@@ -1,0 +1,10 @@
+{
+  "domains": [
+    {
+      "id": "simulation-open",
+      "summary": "Trotter、Taylor、QSP 模拟、LCHS、qDRIFT、Lindblad、Gibbs、蒙特卡洛。",
+      "title": "Hamiltonian simulation and open systems"
+    }
+  ],
+  "schema_version": 1
+}
