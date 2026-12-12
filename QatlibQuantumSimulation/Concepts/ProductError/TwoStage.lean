@@ -22,8 +22,10 @@ theorem two_stage_product_error {H : Type*} [NormedAddCommGroup H] [InnerProduct
     (hε : ∀ i, ‖A i - B i‖ ≤ ε) (hδ : ∀ i, ‖B i - C i‖ ≤ δ) :
     ‖chronologicalProduct A - chronologicalProduct C‖ ≤ (n : ℝ) * (ε + δ) := by
   calc
+    _ = ‖(chronologicalProduct A - chronologicalProduct B) +
+          (chronologicalProduct B - chronologicalProduct C)‖ := by rw [sub_add_sub_cancel]
     _ ≤ ‖chronologicalProduct A - chronologicalProduct B‖ +
-          ‖chronologicalProduct B - chronologicalProduct C‖ := norm_sub_le _ _ _
+          ‖chronologicalProduct B - chronologicalProduct C‖ := norm_add_le _ _
     _ ≤ (n : ℝ) * ε + (n : ℝ) * δ := add_le_add
           (norm_unitary_chronologicalProduct_sub_le_of_le A B hA hB hε)
           (norm_unitary_chronologicalProduct_sub_le_of_le B C hB hC hδ)
