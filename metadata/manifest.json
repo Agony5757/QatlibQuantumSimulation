@@ -1,0 +1,11 @@
+{
+  "schema_version": 4,
+  "libraries": [
+    {
+      "repository": "Agony5757/QatlibQuantumSimulation",
+      "namespace": "QatlibQuantumSimulation",
+      "commit": "7b4b017ec55711748fc8fa7a694cc6e6e312ce7d",
+      "lean_toolchain": "leanprover/lean4:v4.35.0"
+    }
+  ]
+}
