@@ -1,3 +1,18 @@
 {
-  "works": []
+  "works": [
+    {
+      "id": "arxiv:2507.10501",
+      "aliases": [],
+      "source_version": "2507.10501v2",
+      "source_sha256": "45ab9aeb09cac813066aa37efc4dc7fac9f216329e37cc8701e5b2e65980ebc5",
+      "implementations": [
+        {
+          "library": "QatlibQuantumSimulation",
+          "paper_path": "metadata/papers/ProdForm25.json",
+          "lean_commit": "0ec3c942db546f1736ad31b96b520b24eca2f915",
+          "rating_source": "paper_record"
+        }
+      ]
+    }
+  ]
 }

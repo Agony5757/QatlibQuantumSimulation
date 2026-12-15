@@ -4,7 +4,7 @@
     {
       "repository": "Agony5757/QatlibQuantumSimulation",
       "namespace": "QatlibQuantumSimulation",
-      "commit": "dc876fc6cf1a522476060451e849ca4a6556955b",
+      "commit": "0ec3c942db546f1736ad31b96b520b24eca2f915",
       "lean_toolchain": "leanprover/lean4:v4.35.0"
     }
   ]

@@ -1,0 +1,241 @@
+{
+  "paper_id": "ProdForm25",
+  "source_sha256": "45ab9aeb09cac813066aa37efc4dc7fac9f216329e37cc8701e5b2e65980ebc5",
+  "library_commit": "0ec3c942db546f1736ad31b96b520b24eca2f915",
+  "consumer": "verification/ProdForm25Consumer.lean",
+  "source_version": "2507.10501v2",
+  "dimensions": {
+    "math": {
+      "target": "Recover the Lie limits, general composition principles, symmetric order and the finite Suzuki error and count.",
+      "boundary": "The finite-dimensional Lie limits and the explicit recursion are covered. General composition theorems, unrestricted symmetric splitting and universal local synthesis remain outside the implementation.",
+      "claims": {
+        "c001": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumSimulation.ProdForm25.lie_error": {
+              "coverage": "partial_support",
+              "note": "A finite first-order error bound uses the commutator norm and the displayed factor order."
+            },
+            "QatlibQuantumSimulation.ProdForm25.lie_limit": {
+              "coverage": "generalization",
+              "note": "Theorem 6 holds in every finite dimension. The consumer specializes to 2^n."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumSimulation.ProdForm25.ordered_family": {
+              "coverage": "partial_support",
+              "note": "Reversing the input enumeration implements the printed product and counts the Lm unreduced factors."
+            },
+            "QatlibQuantumSimulation.ProdForm25.family_limit": {
+              "coverage": "generalization",
+              "note": "Corollary 4 follows by bounding the error of the ordered word for all positive segment counts in any finite dimension."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumSimulation.ProdForm25.symmetric_error": {
+              "coverage": "restricted",
+              "note": "Proves the two-term Hamiltonian case with explicit nested commutator bound and 3m factors. The unrestricted matrix statement is not inferred."
+            }
+          }
+        },
+        "c006": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c007": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumSimulation.ProdForm25.middle_step": {
+              "coverage": "partial_support",
+              "note": "The central coefficient is strictly between −1 and 0. The odd moment vanishes."
+            },
+            "QatlibQuantumSimulation.ProdForm25.order_and_cost": {
+              "coverage": "full",
+              "note": "For p=2(k+1), proves palindrome symmetry, the raw length and all formal coefficient identities through p for finite lists of complex matrices."
+            }
+          }
+        },
+        "c008": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumSimulation.ProdForm25.segment_bound": {
+              "coverage": "generalization",
+              "note": "A uniform spectral bound on skew-Hermitian generators controls the error at any signed time using its absolute value. Specialize generators to −iH."
+            }
+          }
+        },
+        "c009": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumSimulation.ProdForm25.choose_steps": {
+              "coverage": "partial_support",
+              "note": "The least integer meeting the powered error constraint satisfies the small-step hypothesis and a factor-two relaxation."
+            },
+            "QatlibQuantumSimulation.ProdForm25.exponential_budget": {
+              "coverage": "partial_support",
+              "note": "A natural-number repetition count meets both powered inequalities. The exponent is positive."
+            },
+            "QatlibQuantumSimulation.ProdForm25.simulation_budget": {
+              "coverage": "partial_support",
+              "note": "A single unitary product of skew-Hermitian generators satisfies the norm tolerance and the powered length bound."
+            },
+            "QatlibQuantumSimulation.ProdForm25.hamiltonian_budget": {
+              "coverage": "generalization",
+              "note": "Theorem 10 with any uniform norm bound b, τ=b|t| and p=2(k+1). Positivity makes Nexp^p ε ≤ (L·5^p)^p (Lτ)^(p+1) equivalent to the printed count. The word counts both central half-steps."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Establish local order, finite global accuracy and complexity as system size, time and precision vary.",
+      "boundary": "The repeated-word inequality controls dependence on m, p and ε. No general local compiler cost, optimized order scaling or Ising simulation plot was derived.",
+      "claims": {
+        "c001": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c005": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumSimulation.ProdForm25.symmetric_error": {
+              "coverage": "restricted",
+              "note": "Proves the two-term Hamiltonian case with explicit nested commutator bound and 3m factors. The unrestricted matrix statement is not inferred."
+            }
+          }
+        },
+        "c006": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c008": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumSimulation.ProdForm25.segment_bound": {
+              "coverage": "generalization",
+              "note": "A uniform spectral bound on skew-Hermitian generators controls the error at any signed time using its absolute value. Specialize generators to −iH."
+            }
+          }
+        },
+        "c009": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumSimulation.ProdForm25.choose_steps": {
+              "coverage": "partial_support",
+              "note": "The least integer meeting the powered error constraint satisfies the small-step hypothesis and a factor-two relaxation."
+            },
+            "QatlibQuantumSimulation.ProdForm25.exponential_budget": {
+              "coverage": "partial_support",
+              "note": "A natural-number repetition count meets both powered inequalities. The exponent is positive."
+            },
+            "QatlibQuantumSimulation.ProdForm25.simulation_budget": {
+              "coverage": "partial_support",
+              "note": "A single unitary product of skew-Hermitian generators satisfies the norm tolerance and the powered length bound."
+            },
+            "QatlibQuantumSimulation.ProdForm25.hamiltonian_budget": {
+              "coverage": "generalization",
+              "note": "Theorem 10 with any uniform norm bound b, τ=b|t| and p=2(k+1). Positivity makes Nexp^p ε ≤ (L·5^p)^p (Lτ)^(p+1) equivalent to the printed count. The word counts both central half-steps."
+            }
+          }
+        },
+        "c010": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Implement k-local evolutions over an elementary universal gate set.",
+      "boundary": "The proof ends at an explicit product of unitaries. Neither the local decomposition nor the compiler is formalized here.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Prove the required exponential and elementary-gate counts and compare them with simulations.",
+      "boundary": "Theorem 10 counts unfused exponential factors in the executed product. The smaller worked example does not measure hardware costs, an optimized Ising count or an empirical scaling curve.",
+      "claims": {
+        "c001": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c009": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumSimulation.ProdForm25.choose_steps": {
+              "coverage": "partial_support",
+              "note": "The least integer meeting the powered error constraint satisfies the small-step hypothesis and a factor-two relaxation."
+            },
+            "QatlibQuantumSimulation.ProdForm25.exponential_budget": {
+              "coverage": "partial_support",
+              "note": "A natural-number repetition count meets both powered inequalities. The exponent is positive."
+            },
+            "QatlibQuantumSimulation.ProdForm25.simulation_budget": {
+              "coverage": "partial_support",
+              "note": "A single unitary product of skew-Hermitian generators satisfies the norm tolerance and the powered length bound."
+            },
+            "QatlibQuantumSimulation.ProdForm25.hamiltonian_budget": {
+              "coverage": "generalization",
+              "note": "Theorem 10 with any uniform norm bound b, τ=b|t| and p=2(k+1). Positivity makes Nexp^p ε ≤ (L·5^p)^p (Lτ)^(p+1) equivalent to the printed count. The word counts both central half-steps."
+            }
+          }
+        },
+        "c010": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c011": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
