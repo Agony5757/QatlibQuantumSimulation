@@ -1,4 +1,180 @@
 {
+  "QatlibQuantumSimulation.BanachSuzuki23.binary_error": {
+    "file": "QatlibQuantumSimulation/Papers/BanachSuzuki23/LocalError.lean",
+    "module": "QatlibQuantumSimulation.Papers.BanachSuzuki23.LocalError",
+    "note": "Theorem 2.1, one binary step, with the sum of the two individual operator norms.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BanachSuzuki23"
+      }
+    ],
+    "statement": "theorem binary_error : ∀ {I : Type} [inst : Fintype I] [inst_1 : DecidableEq I] (A B : Matrix I I ℂ) (t : ℝ),\n  have x := |t| * (‖A‖ + ‖B‖);\n  ‖(1 / 2) •\n          (Qatlib.Concepts.TrotterFormula.SuzukiFourth.suzukiExponentialWord [A, B] t +\n            Qatlib.Concepts.TrotterFormula.SuzukiFourth.suzukiExponentialWord [B, A] t) -\n        NormedSpace.exp (t • (A + B))‖ ≤\n    Real.exp x * x ^ 3 / 3",
+    "statement_sha256": "d7df2dea3480e484ea853b04f275fec73e4d81ed11fff362908824dd6f0f8a1e"
+  },
+  "QatlibQuantumSimulation.BanachSuzuki23.binary_limit": {
+    "file": "QatlibQuantumSimulation/Papers/BanachSuzuki23/Limits.lean",
+    "module": "QatlibQuantumSimulation.Papers.BanachSuzuki23.Limits",
+    "note": "The binary Jordan product reaches the exponential even for noncommuting inputs.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "BanachSuzuki23"
+      }
+    ],
+    "statement": "theorem binary_limit : ∀ {I : Type} [inst : Fintype I] [inst_1 : DecidableEq I] (A B : Matrix I I ℂ),\n  Filter.Tendsto\n    (fun n =>\n      ((1 / 2) •\n          (Qatlib.Concepts.TrotterFormula.SuzukiFourth.suzukiExponentialWord [A, B] (1 / ↑n) +\n            Qatlib.Concepts.TrotterFormula.SuzukiFourth.suzukiExponentialWord [B, A] (1 / ↑n))) ^\n        n)\n    Filter.atTop (nhds (NormedSpace.exp (A + B)))",
+    "statement_sha256": "7f8a7b63d3d02c497365f0e317bd3041b6c4d4cc0d841019f718c1631d983b50"
+  },
+  "QatlibQuantumSimulation.BanachSuzuki23.binary_power": {
+    "file": "QatlibQuantumSimulation/Papers/BanachSuzuki23/PowerError.lean",
+    "module": "QatlibQuantumSimulation.Papers.BanachSuzuki23.PowerError",
+    "note": "Theorem 2.1 for every positive repetition count and two arbitrary finite complex matrices.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BanachSuzuki23"
+      }
+    ],
+    "statement": "theorem binary_power : ∀ {I : Type} [inst : Fintype I] [inst_1 : DecidableEq I] (A B : Matrix I I ℂ) {n : ℕ},\n  0 < n →\n    have b := ‖A‖ + ‖B‖;\n    ‖((1 / 2) •\n              (Qatlib.Concepts.TrotterFormula.SuzukiFourth.suzukiExponentialWord [A, B] (1 / ↑n) +\n                Qatlib.Concepts.TrotterFormula.SuzukiFourth.suzukiExponentialWord [B, A] (1 / ↑n))) ^\n            n -\n          NormedSpace.exp (A + B)‖ ≤\n      b ^ 3 * Real.exp b / (3 * ↑n ^ 2)",
+    "statement_sha256": "7ac4b5b8abf54fe5ef6e4b8e8809d62365f5490a14b56ef0b85cdd5ed06cf584"
+  },
+  "QatlibQuantumSimulation.BanachSuzuki23.join_init": {
+    "file": "QatlibQuantumSimulation/Papers/BanachSuzuki23/Coefficients.lean",
+    "module": "QatlibQuantumSimulation.Papers.BanachSuzuki23.Coefficients",
+    "note": "The commutator term of an ordered product cancels in the Jordan average.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BanachSuzuki23"
+      }
+    ],
+    "statement": "theorem join_init : ∀ {R : Type u_1} [inst : Ring R] [inst_1 : Algebra ℝ R] (A B : R),\n  QatlibQuantumSimulation.BanachSuzuki23.join (QatlibQuantumSimulation.BanachSuzuki23.init A)\n      (QatlibQuantumSimulation.BanachSuzuki23.init B) =\n    QatlibQuantumSimulation.BanachSuzuki23.init (A + B)",
+    "statement_sha256": "726360234a04ba2d166770d65f30edffe1527969a7d06b9d1996e1c90c75290b"
+  },
+  "QatlibQuantumSimulation.BanachSuzuki23.left_coefficients": {
+    "file": "QatlibQuantumSimulation/Papers/BanachSuzuki23/Coefficients.lean",
+    "module": "QatlibQuantumSimulation.Papers.BanachSuzuki23.Coefficients",
+    "note": "Left-associated order in Theorem 2.1. No associativity law for the Jordan product is needed.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BanachSuzuki23"
+      }
+    ],
+    "statement": "theorem left_coefficients : ∀ {R : Type u_1} [inst : Ring R] [inst_1 : Algebra ℝ R] (A : R) (xs : List R),\n  List.foldl (fun v B => QatlibQuantumSimulation.BanachSuzuki23.join v (QatlibQuantumSimulation.BanachSuzuki23.init B))\n      (QatlibQuantumSimulation.BanachSuzuki23.init A) xs =\n    QatlibQuantumSimulation.BanachSuzuki23.init (A + xs.sum)",
+    "statement_sha256": "e9e2372c5143dcb4d93ed8ef7fefa19eabbcef5b4533ece264cbb67e49922bbf"
+  },
+  "QatlibQuantumSimulation.BanachSuzuki23.odd_coefficients": {
+    "file": "QatlibQuantumSimulation/Papers/BanachSuzuki23/Coefficients.lean",
+    "module": "QatlibQuantumSimulation.Papers.BanachSuzuki23.Coefficients",
+    "note": "Theorem 3.1 grows from the centre by one ordered pair at a time.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "BanachSuzuki23"
+      }
+    ],
+    "statement": "theorem odd_coefficients : ∀ {R : Type u_1} [inst : Ring R] [inst_1 : Algebra ℝ R] (A : R) (xs : List (R × R)),\n  List.foldl\n      (fun v xy =>\n        QatlibQuantumSimulation.BanachSuzuki23.triple (QatlibQuantumSimulation.BanachSuzuki23.init xy.1) v\n          (QatlibQuantumSimulation.BanachSuzuki23.init xy.2))\n      (QatlibQuantumSimulation.BanachSuzuki23.init A) xs =\n    QatlibQuantumSimulation.BanachSuzuki23.init (A + (List.map (fun xy => xy.1 + xy.2) xs).sum)",
+    "statement_sha256": "19afb36864e6113199a46e15b4759d86dc81e99d355590018f66841a1eece582"
+  },
+  "QatlibQuantumSimulation.BanachSuzuki23.power_bound": {
+    "file": "QatlibQuantumSimulation/Papers/BanachSuzuki23/PowerError.lean",
+    "module": "QatlibQuantumSimulation.Papers.BanachSuzuki23.PowerError",
+    "note": "A pair of opposite words with the same mass bound gives the original\n1/(3n²) constant if the local cubic error estimate is available.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BanachSuzuki23"
+      }
+    ],
+    "statement": "theorem power_bound : ∀ {I : Type} [inst : Fintype I] [inst_1 : DecidableEq I] (xs ys : List (Matrix I I ℂ)) (H : Matrix I I ℂ) (b : ℝ)\n  (n : ℕ),\n  0 < n →\n    Qatlib.Concepts.TrotterFormula.SuzukiFourth.suzukiMass xs ≤ b →\n      Qatlib.Concepts.TrotterFormula.SuzukiFourth.suzukiMass ys ≤ b →\n        ‖H‖ ≤ b →\n          (∀ (t : ℝ),\n              ‖(1 / 2) •\n                      (Qatlib.Concepts.TrotterFormula.SuzukiFourth.suzukiExponentialWord xs t +\n                        Qatlib.Concepts.TrotterFormula.SuzukiFourth.suzukiExponentialWord ys t) -\n                    NormedSpace.exp (t • H)‖ ≤\n                Real.exp (|t| * b) * (|t| * b) ^ 3 / 3) →\n            ‖((1 / 2) •\n                      (Qatlib.Concepts.TrotterFormula.SuzukiFourth.suzukiExponentialWord xs (1 / ↑n) +\n                        Qatlib.Concepts.TrotterFormula.SuzukiFourth.suzukiExponentialWord ys (1 / ↑n))) ^\n                    n -\n                  NormedSpace.exp H‖ ≤\n              b ^ 3 * Real.exp b / (3 * ↑n ^ 2)",
+    "statement_sha256": "bb4b1bdbf2ab39ed541541a0e2b225267bba59a88dd1143ffafbefb72d72ac0b"
+  },
+  "QatlibQuantumSimulation.BanachSuzuki23.triple_error": {
+    "file": "QatlibQuantumSimulation/Papers/BanachSuzuki23/LocalError.lean",
+    "module": "QatlibQuantumSimulation.Papers.BanachSuzuki23.LocalError",
+    "note": "Theorem 3.1, one triple step with B fixed as the middle argument.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "BanachSuzuki23"
+      }
+    ],
+    "statement": "theorem triple_error : ∀ {I : Type} [inst : Fintype I] [inst_1 : DecidableEq I] (A B C : Matrix I I ℂ) (t : ℝ),\n  have x := |t| * (‖A‖ + ‖B‖ + ‖C‖);\n  ‖(1 / 2) •\n          (Qatlib.Concepts.TrotterFormula.SuzukiFourth.suzukiExponentialWord [A, B, C] t +\n            Qatlib.Concepts.TrotterFormula.SuzukiFourth.suzukiExponentialWord [C, B, A] t) -\n        NormedSpace.exp (t • (A + B + C))‖ ≤\n    Real.exp x * x ^ 3 / 3",
+    "statement_sha256": "e60469eac78f19999c14376183f8d4660c7a64ededcc03c08fe06fb22466ba6e"
+  },
+  "QatlibQuantumSimulation.BanachSuzuki23.triple_init": {
+    "file": "QatlibQuantumSimulation/Papers/BanachSuzuki23/Coefficients.lean",
+    "module": "QatlibQuantumSimulation.Papers.BanachSuzuki23.Coefficients",
+    "note": "In the triple average each ordered pair occurs once in each direction.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "BanachSuzuki23"
+      }
+    ],
+    "statement": "theorem triple_init : ∀ {R : Type u_1} [inst : Ring R] [inst_1 : Algebra ℝ R] (A B C : R),\n  QatlibQuantumSimulation.BanachSuzuki23.triple (QatlibQuantumSimulation.BanachSuzuki23.init A)\n      (QatlibQuantumSimulation.BanachSuzuki23.init B) (QatlibQuantumSimulation.BanachSuzuki23.init C) =\n    QatlibQuantumSimulation.BanachSuzuki23.init (A + B + C)",
+    "statement_sha256": "c37c7bda4ed15f2efa0a4b7ac66f88f615dd184df793b15de97b1a09f08a26a2"
+  },
+  "QatlibQuantumSimulation.BanachSuzuki23.triple_limit": {
+    "file": "QatlibQuantumSimulation/Papers/BanachSuzuki23/Limits.lean",
+    "module": "QatlibQuantumSimulation.Papers.BanachSuzuki23.Limits",
+    "note": "The two orders of a single Jordan triple give the three-generator limit.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "BanachSuzuki23"
+      }
+    ],
+    "statement": "theorem triple_limit : ∀ {I : Type} [inst : Fintype I] [inst_1 : DecidableEq I] (A B C : Matrix I I ℂ),\n  Filter.Tendsto\n    (fun n =>\n      ((1 / 2) •\n          (Qatlib.Concepts.TrotterFormula.SuzukiFourth.suzukiExponentialWord [A, B, C] (1 / ↑n) +\n            Qatlib.Concepts.TrotterFormula.SuzukiFourth.suzukiExponentialWord [C, B, A] (1 / ↑n))) ^\n        n)\n    Filter.atTop (nhds (NormedSpace.exp (A + B + C)))",
+    "statement_sha256": "127340a755505632fd28d8afa27750be39d91f3f2fa9738ab13fb67c88df6996"
+  },
+  "QatlibQuantumSimulation.BanachSuzuki23.triple_power": {
+    "file": "QatlibQuantumSimulation/Papers/BanachSuzuki23/PowerError.lean",
+    "module": "QatlibQuantumSimulation.Papers.BanachSuzuki23.PowerError",
+    "note": "Theorem 3.1 for one triple, with B in the centre and all n positive.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "BanachSuzuki23"
+      }
+    ],
+    "statement": "theorem triple_power : ∀ {I : Type} [inst : Fintype I] [inst_1 : DecidableEq I] (A B C : Matrix I I ℂ) {n : ℕ},\n  0 < n →\n    have b := ‖A‖ + ‖B‖ + ‖C‖;\n    ‖((1 / 2) •\n              (Qatlib.Concepts.TrotterFormula.SuzukiFourth.suzukiExponentialWord [A, B, C] (1 / ↑n) +\n                Qatlib.Concepts.TrotterFormula.SuzukiFourth.suzukiExponentialWord [C, B, A] (1 / ↑n))) ^\n            n -\n          NormedSpace.exp (A + B + C)‖ ≤\n      b ^ 3 * Real.exp b / (3 * ↑n ^ 2)",
+    "statement_sha256": "0814b9b68de197cfb603fa5bb4fc69746adbfc5c15d49e1e682d093d4e5b8c99"
+  },
   "QatlibQuantumSimulation.Concepts.ProductError.two_stage_product_error": {
     "file": "QatlibQuantumSimulation/Concepts/ProductError/TwoStage.lean",
     "module": "QatlibQuantumSimulation.Concepts.ProductError.TwoStage",

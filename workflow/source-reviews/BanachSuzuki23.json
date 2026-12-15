@@ -1,0 +1,129 @@
+{
+  "paper_id": "BanachSuzuki23",
+  "library_commit": "496a0d1bc29bac4171195e9086e463e207217e74",
+  "source_sha256": "75f6fc54f96ed8e7a455a2074a81a603d437a5ddb9bd400eea958ad57dd0f4bf",
+  "source_version": "2306.13791v4",
+  "consumer": "verification/BanachSuzuki23Consumer.lean",
+  "dimensions": {
+    "math": {
+      "target": "Verify Jordan and nested triple limits with their noncommutative coefficient identities.",
+      "boundary": "The coefficient argument works at all finite lengths for algebras over the reals. The analytic proof covers a binary step and a single triple in finite complex matrices. General Banach-algebra norm tails remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumSimulation.BanachSuzuki23.join_init": {
+              "coverage": "restricted",
+              "note": "The Jordan average agrees through degree two for any real associative algebra."
+            },
+            "QatlibQuantumSimulation.BanachSuzuki23.left_coefficients": {
+              "coverage": "restricted",
+              "note": "All left folds have the required degree-two coefficients. The remainder for arbitrary lengths is open."
+            },
+            "QatlibQuantumSimulation.BanachSuzuki23.binary_error": {
+              "coverage": "restricted",
+              "note": "The one-step remainder is controlled for arbitrary finite complex matrices with two summands."
+            },
+            "QatlibQuantumSimulation.BanachSuzuki23.power_bound": {
+              "coverage": "restricted",
+              "note": "The power inequality converts the cubic local estimate to the desired constant for a controlled word pair."
+            },
+            "QatlibQuantumSimulation.BanachSuzuki23.binary_power": {
+              "coverage": "restricted",
+              "note": "Every positive n and the stated constant are proved for two finite complex matrices. No commutation is required."
+            }
+          }
+        },
+        "c002": {
+          "core": false,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumSimulation.BanachSuzuki23.binary_limit": {
+              "coverage": "restricted",
+              "note": "The displayed two-term limit is proved for finite matrices."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumSimulation.BanachSuzuki23.triple_init": {
+              "coverage": "restricted",
+              "note": "A triple has the correct linear and quadratic terms with the middle position fixed."
+            },
+            "QatlibQuantumSimulation.BanachSuzuki23.odd_coefficients": {
+              "coverage": "restricted",
+              "note": "The pair recursion covers every odd length at the coefficient level."
+            },
+            "QatlibQuantumSimulation.BanachSuzuki23.triple_error": {
+              "coverage": "restricted",
+              "note": "The single-triple local estimate uses two opposite exponential words in operator norm."
+            },
+            "QatlibQuantumSimulation.BanachSuzuki23.triple_power": {
+              "coverage": "restricted",
+              "note": "The n-step error has the stated constant for one arbitrary finite complex matrix triple."
+            }
+          }
+        },
+        "c004": {
+          "core": false,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumSimulation.BanachSuzuki23.triple_limit": {
+              "coverage": "restricted",
+              "note": "Convergence for p=1 allows equal outside generators. The complete recursion in a general Banach algebra is open."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Preserve the factor 1/(3n²) for both ordered recursions.",
+      "boundary": "The full n dependence and constant are proved for two summands and one triple. No general all-length norm estimate is claimed.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumSimulation.BanachSuzuki23.binary_error": {
+              "coverage": "restricted",
+              "note": "The one-step remainder is controlled for arbitrary finite complex matrices with two summands."
+            },
+            "QatlibQuantumSimulation.BanachSuzuki23.power_bound": {
+              "coverage": "restricted",
+              "note": "The power inequality converts the cubic local estimate to the desired constant for a controlled word pair."
+            },
+            "QatlibQuantumSimulation.BanachSuzuki23.binary_power": {
+              "coverage": "restricted",
+              "note": "Every positive n and the stated constant are proved for two finite complex matrices. No commutation is required."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumSimulation.BanachSuzuki23.triple_error": {
+              "coverage": "restricted",
+              "note": "The single-triple local estimate uses two opposite exponential words in operator norm."
+            },
+            "QatlibQuantumSimulation.BanachSuzuki23.triple_power": {
+              "coverage": "restricted",
+              "note": "The n-step error has the stated constant for one arbitrary finite complex matrix triple."
+            }
+          }
+        }
+      }
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The source estimates elements of a Banach algebra. It gives no circuit implementation objective."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The integer n indexes analytic approximants. The paper has no separate query, gate or computational resource bound."
+    }
+  }
+}

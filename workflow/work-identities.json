@@ -13,6 +13,20 @@
           "rating_source": "paper_record"
         }
       ]
+    },
+    {
+      "id": "arxiv:2306.13791",
+      "aliases": [],
+      "source_version": "2306.13791v4",
+      "source_sha256": "75f6fc54f96ed8e7a455a2074a81a603d437a5ddb9bd400eea958ad57dd0f4bf",
+      "implementations": [
+        {
+          "library": "QatlibQuantumSimulation",
+          "paper_path": "metadata/papers/BanachSuzuki23.json",
+          "lean_commit": "496a0d1bc29bac4171195e9086e463e207217e74",
+          "rating_source": "paper_record"
+        }
+      ]
     }
   ]
 }
