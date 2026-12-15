@@ -1,6 +1,6 @@
 module
 
-public import Qatlib.Foundations.OperatorErrors.UnitaryProducts.OperatorProductBounds
+public import Qatlib.Foundations.Operator.Norms.OperatorErrors.UnitaryProducts.OperatorProductBounds
 
 /-!
 # ProductError

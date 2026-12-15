@@ -1,3 +1,5 @@
 module
 
 public import QatlibQuantumSimulation.Concepts.ProductError.TwoStage
+public import QatlibQuantumSimulation.Papers.ProdForm25.FiveBlock
+public import QatlibQuantumSimulation.Papers.ProdForm25.SegmentBounds
