@@ -1,0 +1,11 @@
+# Product formulas for Hamiltonian simulation
+
+The reviewed source is [Javier Lopez-Cerezo, arXiv 2507.10501v2](https://arxiv.org/pdf/2507.10501v2), SHA-256 `45ab9aeb09cac813066aa37efc4dc7fac9f216329e37cc8701e5b2e65980ebc5`. This is the first reading in the A11 schedule. It is a survey. The Lean files are independent derivations from the stated equations and the Qatlib product-formula interfaces. No PDF, numerical code, plot or extended passage from the work is redistributed.
+
+Chapter 3, pp. 27–29, writes matrix products from left to right. The Qatlib interpreter left-multiplies each new step. The two-term call therefore takes B before A and the finite-order implementation traverses the reversed enumeration. The limits apply to arbitrary finite dimension, including the requested qubit specialization. Chapter 3, pp. 32–35, gives the symmetric construction. The implemented three-factor bound uses Hermitian matrices and nested commutators.
+
+For pp. 38–43 the order is p = 2(k+1). We count each half-step in the word of Theorem 10, including both copies of the central exponential. The library supplies a bound on the Taylor remainder of the actual recursive word. Norm subadditivity and 3^k + 1 ≤ 2·5^k bound the generator mass. If C = 2·5^k·L·b·|t| ≤ m then the exponential remainder factor is bounded using 2e ≤ 6 ≤ (p+1)!. This gives the stated C^(p+1)/m^p bound. The least feasible natural m avoids a rounding assumption in the proof. Clearing the positive p-th root gives the equivalent length inequality. The Hermitian specialization uses generators −iH and any common norm bound b.
+
+The ordinary consumer checks zero commutator, qubit limits, unfused counts, and positive precision. With two generators of norm at most one, time 1 and precision 1/16, a direct fourth-order choice m = 85 gives error at most 20^5/85^4 ≤ 1/16 at 1,700 exponentials. The more general powered inequality alone implies an upper bound of 6,000 for the existential example. Neither is a minimum count or a count of elementary hardware gates.
+
+The general composition theorems, local universal compilation, optimized order, Ising demonstrations and Appendix A experiments remain separate obligations. The adjacent JSON records the source revision, per-claim evidence and ratings.

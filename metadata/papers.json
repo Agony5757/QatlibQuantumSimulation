@@ -1,1 +1,42 @@
-{}
+{
+  "BanachSuzuki23": {
+    "arxiv_id": "2306.13791",
+    "authors": [
+      "Zhenhua Wang"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "file": "metadata/papers/BanachSuzuki23.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.BanachSuzuki23.Coefficients",
+      "QatlibQuantumSimulation.Papers.BanachSuzuki23.Limits",
+      "QatlibQuantumSimulation.Papers.BanachSuzuki23.LocalError",
+      "QatlibQuantumSimulation.Papers.BanachSuzuki23.PowerError"
+    ],
+    "supplemental_results": 0,
+    "theorems": 11,
+    "title": "Suzuki Type Estimates for Exponentiated Sums and Generalized Lie-Trotter Formulas in Banach Algebras",
+    "year": "2025"
+  },
+  "ProdForm25": {
+    "arxiv_id": "2507.10501",
+    "authors": [
+      "Javier Lopez-Cerezo"
+    ],
+    "cited_by": [],
+    "claims": 11,
+    "file": "metadata/papers/ProdForm25.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.ProdForm25.FiveBlock",
+      "QatlibQuantumSimulation.Papers.ProdForm25.Hamiltonian",
+      "QatlibQuantumSimulation.Papers.ProdForm25.OrderedFamily",
+      "QatlibQuantumSimulation.Papers.ProdForm25.SegmentBounds",
+      "QatlibQuantumSimulation.Papers.ProdForm25.SimulationCost",
+      "QatlibQuantumSimulation.Papers.ProdForm25.Steps"
+    ],
+    "supplemental_results": 0,
+    "theorems": 12,
+    "title": "A Rigorous Introduction to Hamiltonian Simulation via High-Order Product Formulas",
+    "year": "2025"
+  }
+}
