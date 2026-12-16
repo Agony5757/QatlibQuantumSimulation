@@ -1,18 +1,30 @@
-# Quantum simulation
+<div align="center">
 
-[简体中文](README.zh.md) · [Plan #1](https://github.com/quantum-atlas-ai/QatlibQuantumSimulation/issues/1) · [Ledger #3](https://github.com/quantum-atlas-ai/QatlibQuantumSimulation/issues/3) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
+# Qatlib · Quantum simulation
 
-This library covers Hamiltonian simulation and error bounds for products of operators. The [paper index](metadata/papers.json) contains 2 records. Check each record for proved scope and remaining obligations.
+[简体中文](README.zh.md) · [Papers](https://quantum-atlas-ai.github.io/qatlib/en/papers.html?repo=QatlibQuantumSimulation) · [Findings](https://quantum-atlas-ai.github.io/qatlib/en/papers.html?repo=QatlibQuantumSimulation&tab=errata) · [Dependencies & builds](https://quantum-atlas-ai.github.io/qatlib/en/papers.html?tab=build) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
 
-We formalize original research papers. Reviews, surveys, tutorials, lecture notes and textbooks help locate primary sources. They remain available for citation and do not count as new formalization targets.
+</div>
 
-Build this domain library independently. Qatlib provides common definitions, algorithm interfaces and Zoo papers. Domain-specific results and their evidence live here. Consult Metadata for references without installing other domain repositories. [Optional certificates](https://github.com/quantum-atlas-ai/qatlib-certificates) are available separately.
+The library studies how approximations to individual operators affect a simulated evolution. It covers Hamiltonian simulation, product formulas and bounds on accumulated error.
 
-The [version lock](workflow/baseline.json) pairs Qatlib v2026.12.10 with Metadata v2026.12.10 (schema v4).
+The [paper index](metadata/papers.json) links each record to its source edition, Lean declarations and proof coverage. Check the hypotheses and remaining gaps before reusing a result.
 
-## Using a result
+## Using this library
 
-Install [elan](https://github.com/leanprover/elan) and work in the repository root. Use the pinned [Lean toolchain](lean-toolchain) and [Lake manifest](lake-manifest.json). The only direct package dependency is [Qatlib](https://github.com/quantum-atlas-ai/qatlib).
+Install [elan](https://github.com/leanprover/elan) and run the commands from the repository root. The [toolchain](lean-toolchain) selects Lean 4.35.0. [Qatlib v2026.12.10](https://github.com/quantum-atlas-ai/qatlib/releases/tag/v2026.12.10) is the only direct [Lake dependency](lakefile.toml). You can build this library without cloning other domain repositories.
+
+For a product of two unitary factors, two successive approximations with per-factor errors ε and δ give a total error of at most 2(ε + δ).
+
+```lean
+import QatlibQuantumSimulation.Concepts.ProductError.TwoStage
+
+#check QatlibQuantumSimulation.Concepts.ProductError.two_stage_product_error
+```
+
+[Theorem source](QatlibQuantumSimulation/Concepts/ProductError/TwoStage.lean) · [Worked example](verification/DomainConsumer.lean)
+
+To build just this module, inspect its dependencies, fetch the required cache entries and then run Lake.
 
 ```sh
 python3 -B scripts/check.py plan --target QatlibQuantumSimulation.Concepts.ProductError.TwoStage
@@ -20,28 +32,29 @@ python3 -B scripts/check.py cache --target QatlibQuantumSimulation.Concepts.Prod
 lake build +QatlibQuantumSimulation.Concepts.ProductError.TwoStage
 ```
 
-```lean
-import QatlibQuantumSimulation.Concepts.ProductError.TwoStage
-```
+## Papers and findings
 
-[Consumer example](verification/DomainConsumer.lean) · Given successive replacement bounds ε and δ, the two-step unitary product has error at most 2(ε + δ).
+We formalize results from original research papers. Reviews, surveys, tutorials, lecture notes and textbooks serve as background and help locate primary sources.
 
-## Pinned papers
+Each [paper record](metadata/papers) stores findings in `errata`. The record distinguishes confirmed defects, documented observations and cases where review found no defect. [Open an issue](https://github.com/quantum-atlas-ai/QatlibQuantumSimulation/issues/new) with the source edition, page or equation, and supporting evidence.
 
-The [source roster](workflow/batch-roster.json) records the selected editions. From the repository root, use Python 3.11 or later to list and download the same selection. The downloader verifies SHA-256 digests.
+### Source editions
+
+With Python 3.11 or later, list the default selection from the [source list](workflow/batch-roster.json) before downloading. The downloader verifies each file against its recorded SHA-256 digest.
 
 ```sh
 python3 -m venv ../QatlibQuantumSimulation-paper-tools
 . ../QatlibQuantumSimulation-paper-tools/bin/activate
 python -m pip install 'qatlas-cli==0.34.0'
-python -B scripts/fetch_papers.py --check
-python -B scripts/fetch_papers.py --list --batch 1
-python -B scripts/fetch_papers.py --download ../QatlibQuantumSimulation-papers --batch 1
+python -B scripts/fetch_papers.py --list
+python -B scripts/fetch_papers.py --download ../QatlibQuantumSimulation-papers
 ```
 
-## Full verification
+## Verification
 
-The first build also prepares locked upstream dependencies. For library-wide verification, use the commands below. The full set of checks is in [GitHub Actions](.github/workflows/verify.yml).
+The [version record](workflow/baseline.json) pairs [Qatlib v2026.12.10](https://github.com/quantum-atlas-ai/qatlib/releases/tag/v2026.12.10) with [Metadata v2026.12.10](https://github.com/quantum-atlas-ai/qatlib-metadata/releases/tag/v2026.12.10). The [Lake manifest](lake-manifest.json) fixes transitive dependencies. The [verification workflow](.github/workflows/verify.yml) lists all checks.
+
+For a full build, check the library and its axioms, then run the example above.
 
 ```sh
 python3 -B scripts/check.py lint
@@ -51,4 +64,4 @@ python3 -B scripts/check.py audit
 lake --no-build lean verification/DomainConsumer.lean
 ```
 
-[Upstream pins](workflow/baseline.json) · [Metadata v4](metadata/manifest.json) · [Qatlib](https://github.com/quantum-atlas-ai/qatlib)
+[Qatlib](https://github.com/quantum-atlas-ai/qatlib) · [Metadata v4](metadata/manifest.json) · [Optional certificates](https://github.com/quantum-atlas-ai/qatlib-certificates)
