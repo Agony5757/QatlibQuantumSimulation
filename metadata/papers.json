@@ -1,4 +1,31 @@
 {
+  "AltQAOAHad19": {
+    "arxiv_id": "1709.03489",
+    "authors": [
+      "Stuart Hadfield",
+      "Zhihui Wang",
+      "Bryan O'Gorman",
+      "Eleanor G. Rieffel",
+      "Davide Venturelli",
+      "Rupak Biswas"
+    ],
+    "cited_by": [
+      "ProjectorQAOA26",
+      "QAOAWeighted24"
+    ],
+    "claims": 59,
+    "file": "metadata/papers/AltQAOAHad19.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.AltQAOAHad19.IndepMixer",
+      "QatlibQuantumSimulation.Papers.AltQAOAHad19.IndepMoves",
+      "QatlibQuantumSimulation.Papers.AltQAOAHad19.ParitySchedule",
+      "QatlibQuantumSimulation.Papers.AltQAOAHad19.QuditMix.WeightPreservation"
+    ],
+    "supplemental_results": 6,
+    "theorems": 33,
+    "title": "From the Quantum Approximate Optimization Algorithm to a Quantum Alternating Operator Ansatz",
+    "year": "2019"
+  },
   "BanachSuzuki23": {
     "arxiv_id": "2306.13791",
     "authors": [
@@ -17,6 +44,1659 @@
     "theorems": 11,
     "title": "Suzuki Type Estimates for Exponentiated Sums and Generalized Lie-Trotter Formulas in Banach Algebras",
     "year": "2025"
+  },
+  "BlackBoxHam09": {
+    "arxiv_id": "0910.4157",
+    "authors": [
+      "Dominic W. Berry",
+      "Andrew M. Childs"
+    ],
+    "cited_by": [
+      "BlockEncMatPw18",
+      "CommutLCHS26",
+      "ContourMatFun21",
+      "EntangleSim24",
+      "LinDynamics23",
+      "QDynamics10",
+      "QHop21",
+      "QSPHaah19",
+      "SlowHamSim26",
+      "SpectralAmp17",
+      "StarDecompSim10",
+      "UnboundedSim20"
+    ],
+    "claims": 23,
+    "file": "metadata/papers/BlackBoxHam09.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.BlackBoxHam09.MainResults.Defs",
+      "QatlibQuantumSimulation.Papers.BlackBoxHam09.MainResults.Model.BlackBoxHamModel",
+      "QatlibQuantumSimulation.Papers.BlackBoxHam09.MainResults.NonSparse.Corollary3",
+      "QatlibQuantumSimulation.Papers.BlackBoxHam09.MainResults.NonSparse.Lemma6",
+      "QatlibQuantumSimulation.Papers.BlackBoxHam09.MainResults.NonSparse.Lemma8",
+      "QatlibQuantumSimulation.Papers.BlackBoxHam09.MainResults.NonSparse.Theorem2",
+      "QatlibQuantumSimulation.Papers.BlackBoxHam09.MainResults.NonSparse.Theorem9",
+      "QatlibQuantumSimulation.Papers.BlackBoxHam09.MainResults.Sparse.Lemma4",
+      "QatlibQuantumSimulation.Papers.BlackBoxHam09.MainResults.Sparse.Lemma5",
+      "QatlibQuantumSimulation.Papers.BlackBoxHam09.MainResults.Sparse.Lemma7",
+      "QatlibQuantumSimulation.Papers.BlackBoxHam09.MainResults.Sparse.Theorem1",
+      "QatlibQuantumSimulation.Papers.BlackBoxHam09.MainResults.SparseLocation",
+      "QatlibQuantumSimulation.Papers.BlackBoxHam09.MainResults.StateError",
+      "QatlibQuantumSimulation.Papers.BlackBoxHam09.MainResults.Unitary.Corollary12",
+      "QatlibQuantumSimulation.Papers.BlackBoxHam09.MainResults.Unitary.Corollary13",
+      "QatlibQuantumSimulation.Papers.BlackBoxHam09.MainResults.Unitary.Lemma10",
+      "QatlibQuantumSimulation.Papers.BlackBoxHam09.MainResults.Unitary.Theorem11"
+    ],
+    "supplemental_results": 39,
+    "theorems": 181,
+    "title": "Black-box Hamiltonian simulation and unitary implementation",
+    "year": "2009"
+  },
+  "BlockEncMatPw18": {
+    "arxiv_id": "1804.01973",
+    "authors": [
+      "Shantanav Chakraborty",
+      "András Gilyén",
+      "Stacey Jeffery"
+    ],
+    "cited_by": [
+      "BlockEncMatPw18",
+      "ContourMatFun21",
+      "EigenFilter19",
+      "EnsembleQSP26",
+      "QHop21",
+      "StochUnitar24"
+    ],
+    "claims": 50,
+    "file": "metadata/papers/BlockEncMatPw18.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.BlockEncMatPw18.MainResults.Amplification.OrdinaryAmplification",
+      "QatlibQuantumSimulation.Papers.BlockEncMatPw18.MainResults.Amplification.VariableTimeComplexity",
+      "QatlibQuantumSimulation.Papers.BlockEncMatPw18.MainResults.Complement",
+      "QatlibQuantumSimulation.Papers.BlockEncMatPw18.MainResults.Encoding.EncodingCalculus",
+      "QatlibQuantumSimulation.Papers.BlockEncMatPw18.MainResults.Evolution.EvolutionLipschitz",
+      "QatlibQuantumSimulation.Papers.BlockEncMatPw18.MainResults.Network.DissipatedPower",
+      "QatlibQuantumSimulation.Papers.BlockEncMatPw18.MainResults.PowerSeriesMass",
+      "QatlibQuantumSimulation.Papers.BlockEncMatPw18.MainResults.Powers.ControlledHamiltonianSimulation",
+      "QatlibQuantumSimulation.Papers.BlockEncMatPw18.MainResults.Powers.HermitianPowers",
+      "QatlibQuantumSimulation.Papers.BlockEncMatPw18.MainResults.Regression.RegressionSolvers"
+    ],
+    "supplemental_results": 11,
+    "theorems": 25,
+    "title": "The power of block-encoded matrix powers: improved regression techniques via faster Hamiltonian simulation",
+    "year": "2018"
+  },
+  "Cbmd26": {
+    "arxiv_id": "2511.10267",
+    "authors": [
+      "Chao Wang",
+      "Huan-Yu Liu",
+      "Cheng Xue",
+      "Xi-Ning Zhuang",
+      "Menghan Dou",
+      "Zhao-Yun Chen",
+      "Guo-Ping Guo"
+    ],
+    "cited_by": [
+      "CommutLCHS26"
+    ],
+    "claims": 10,
+    "doi": "10.1088/2058-9565/ae7b7e",
+    "file": "metadata/papers/Cbmd26.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.ApproximateQSVTBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.ApproximationAiry",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.ApproximationAmplifier",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.ApproximationCauchy",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.ApproximationEntire",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.ApproximationJackson",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.ApproximationPropagators",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.ApproximationSharpQSVT",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.ApproximationWindow",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.CleanTwoOracleWord",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.CoherentFreshWordBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.CoherentSampleBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.CommonNormalizationBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.ComplexPolynomialSplit",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.ComputationalAmplificationBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.ComputationalAmplificationBudget",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.ComputationalWorkspaceBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.ControlledAccessBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.CosineConditionNumberBudget",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.CosineOutputQueryBudget",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.CosineQueryBudget",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.CosineSecondOrderAmplification",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.CosineSecondOrderConsumer",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.CountedAmplificationBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.CountedQSVTBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.DynamicCBMDConsumer",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.DynamicCBMDParameters",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.DynamicFinalQueryBudget",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.DynamicFreshRegisterBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.DynamicGridAddressBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.DynamicGridConsumer",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.DynamicHalfAccuracyBudget",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.DynamicKernelFamily",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.DynamicKernelGridTarget",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.DynamicOriginalGridConsumer",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.DynamicOriginalOracleBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.DynamicOuterWordBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.DynamicSampleInputBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.DynamicTimeOracleBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.DynamicZeroTimeBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.DysonCoefficientBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.DysonGridCircuitBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.DysonGridSegments",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.DysonSegmentEvolution",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.FourBranchWordBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.FreshSignalWordBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.IndexedQSVTBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.InputBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.OriginalAStaticAmplification",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.OriginalAStaticConsumer",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.OriginalAStaticDecodedAmplification",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.OriginalAStaticDecodedWord",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.OriginalAStaticUniformOuter",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.OriginalAStaticWord",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.OuterBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.OutputNormEstimateBudget",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.PiecewiseGridDysonError",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.PiecewiseGridFreeze",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.PreparedPredicateFlatten",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.PropagatorSpectralBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.QSVTBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.QueryCostBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.RegisterLCUBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.RobustDysonSegmentBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.RoutedWordLCUBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.SecondOrderCertificateBudget",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.SecondOrderComputationalFrame",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.SecondOrderDecodedWord",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.SecondOrderPaperNormalization",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.SecondOrderZeroTime",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.SelectedOracleWordBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.SeparateOracleBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.SeparateSecondOrderConsumer",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.SeparateSecondOrderWord",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.StaticCBMDConsumer",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.StaticCBMDParameters",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.StaticCBMDUniformConsumer",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.StaticComputationalFrame",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.StaticExponentialBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.StaticFinalQueryBudget",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.StaticKernelFamily",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.StaticQueryBudget",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.ThreeOracleAmplification",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.ThreeOracleCombinedCost",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.ThreeOracleWorstCase",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.TwoOracleWordBridge",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.UniformPropagatorApproximation",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.UniformQSVTPhases",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Algorithms.UniformSelectedQSVT",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Results.AnalysisResults",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Results.CosineSecondOrderPaper",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Results.DynamicCBMDPaperTheorem",
+      "QatlibQuantumSimulation.Papers.Cbmd26.Results.StaticCBMDPaperTheorem"
+    ],
+    "supplemental_results": 632,
+    "theorems": 647,
+    "title": "Quantum Simulation of Non-Hermitian Special Functions and Dynamics via Contour-based Matrix Decomposition",
+    "year": "2026"
+  },
+  "CfqMagnus24": {
+    "arxiv_id": "2403.13889",
+    "authors": [
+      "Pablo Antonio Moreno Casares",
+      "Modjtaba Shokrian Zini",
+      "Juan Miguel Arrazola"
+    ],
+    "cited_by": [
+      "HighMagnus25",
+      "LocalMagnus24",
+      "UnifiedTDS24"
+    ],
+    "claims": 6,
+    "doi": "10.22331/q-2024-12-17-1567",
+    "file": "metadata/papers/CfqMagnus24.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Quantum simulation of time-dependent Hamiltonians via commutator-free quasi-Magnus operators",
+    "year": "2024"
+  },
+  "CircDepthShen26": {
+    "arxiv_id": "2610.01839",
+    "authors": [
+      "Zheyu Shen",
+      "Yusen Wu",
+      "Penghui Yao",
+      "Xiao Yuan",
+      "Yukun Zhang"
+    ],
+    "cited_by": [],
+    "claims": 20,
+    "file": "metadata/papers/CircDepthShen26.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.CircDepthShen26.DepthLowerBound.Model",
+      "QatlibQuantumSimulation.Papers.CircDepthShen26.DepthLowerBound.ProbeEstimates",
+      "QatlibQuantumSimulation.Papers.CircDepthShen26.DepthLowerBound.PropagationTails",
+      "QatlibQuantumSimulation.Papers.CircDepthShen26.ShortTimeBlock.Basic",
+      "QatlibQuantumSimulation.Papers.CircDepthShen26.ShortTimeBlock.Ops",
+      "QatlibQuantumSimulation.Papers.CircDepthShen26.ShortTimeBlock.SourceCorollary13",
+      "QatlibQuantumSimulation.Papers.CircDepthShen26.ShortTimeBlock.SourceLemma10",
+      "QatlibQuantumSimulation.Papers.CircDepthShen26.ShortTimeBlock.SourceLemma12",
+      "QatlibQuantumSimulation.Papers.CircDepthShen26.ShortTimeBlock.SourceLemma14",
+      "QatlibQuantumSimulation.Papers.CircDepthShen26.ShortTimeBlock.SourceLemma22",
+      "QatlibQuantumSimulation.Papers.CircDepthShen26.ShortTimeBlock.SourceLemma23",
+      "QatlibQuantumSimulation.Papers.CircDepthShen26.ShortTimeBlock.SourceLemma6",
+      "QatlibQuantumSimulation.Papers.CircDepthShen26.ShortTimeBlock.SourceTheorem1",
+      "QatlibQuantumSimulation.Papers.CircDepthShen26.ShortTimeBlock.SourceTheorem2"
+    ],
+    "supplemental_results": 9,
+    "theorems": 22,
+    "title": "Toward Optimal Circuit Depth for Geometrically Local Hamiltonian Simulation",
+    "year": "2026"
+  },
+  "ClassCfEt11": {
+    "arxiv_id": "1102.5071",
+    "authors": [
+      "Andreas Alvermann",
+      "Holger Fehske"
+    ],
+    "cited_by": [
+      "CfqMagnus24"
+    ],
+    "claims": 3,
+    "doi": "10.1016/j.jcp.2011.04.006",
+    "file": "metadata/papers/ClassCfEt11.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "High-order commutator-free exponential time-propagation of driven quantum systems",
+    "year": "2011"
+  },
+  "CollideMark20": {
+    "arxiv_id": "2010.13910",
+    "authors": [
+      "Marco Cattaneo",
+      "Gabriele De Chiara",
+      "Sabrina Maniscalco",
+      "Roberta Zambrini",
+      "Gian Luca Giorgi"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "doi": "10.1103/physrevlett.126.130403",
+    "file": "metadata/papers/CollideMark20.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Collision models can efficiently simulate any multipartite Markovian quantum dynamics",
+    "year": "2020"
+  },
+  "CommutLCHS26": {
+    "arxiv_id": "2606.11475",
+    "authors": [
+      "Junaid Aftab",
+      "Dong An",
+      "Konstantina Trivisa"
+    ],
+    "cited_by": [],
+    "claims": 59,
+    "file": "metadata/papers/CommutLCHS26.json",
+    "modules": [
+      "Qatlib.Papers.CommutLCHS26.MainResults.TimeOrderedPicard",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.BCHBalancedVisits",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.BCHCloneBudget",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.BCHCommBudget",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.BCHCommMass",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.BCHControlled",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.BCHConvergence",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.BCHCutCounts",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.BCHDynkin",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.BCHEulerian",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.BCHExpansion",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.BCHFormal",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.BCHHalfBudget",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.BCHMassProducts",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.BCHMatrixBudget",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.BCHMultidegree",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.BCHMultilinear",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.BCHOddEvaluation",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.BCHPerturbation",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.BCHPhi",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.BCHPolarCoeff",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.BCHPolarWord",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.BCHPolarization",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.BCHWordCuts",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.BCHWordEval",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.BCHWordLie",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.BCHWordLog",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.BCHWordPowers",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.ChebyshevCondition",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.ChebyshevNodes",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.CommutatorGrowth",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.CommutatorProducts",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.CommutatorProfile",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.CompressedPowers",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.ContinuousMPF",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.ContourSurrogate",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.DysonCoefficients",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.DysonExpansion",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.FormalPowers",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.GeneralMPF",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.KernelStrip",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.MPFCommutatorBound",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.MPFCountBounds",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.MPFGeometric",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.MPFLongTime",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.MPFMeasured",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.MPFMomentSeries",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.MPFOAAAccuracy",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.MPFOAAChoice",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.MPFOAALCU",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.MPFOAAPadding",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.MPFOAARobust",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.MPFOAAScalar",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.MPFOAASine",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.MPFOAAWord",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.MPFRemainder",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.MPFRootBound",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.MPFRootProfile",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.MPFRootStep",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.MPFSegments",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.MeasuredRounds",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.MixedDyson",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.MultilinearSums",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.PerturbationDyson",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.PoissonMesh",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.PolynomialSecant",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.RepeatedMPF",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.SinhStrip",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.SinhWidth",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.StripContour",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.StripSampling",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.SubdivisionPolynomial",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.MainResults.TwoSpectra",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.QuadratureCmp.BudgetRates",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.QuadratureCmp.FinalBoundGap",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.QuadratureCmp.MomentRates",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.QuadratureCmp.Moments",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.QuadratureCmp.RawMPF",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.QuadratureCmp.SinhBudget",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.QuadratureCmp.SinhError",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.QuadratureCmp.SinhGeometry",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.QuadratureCmp.SinhMomentBounds",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.QuadratureCmp.SinhMomentGap",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.QuadratureCmp.SinhMoments",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.QuadratureCmp.SinhProfile",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.QuadratureCmp.SinhRule",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.QuadratureCmp.TailBudget",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.QuadratureCmp.Trapezoid",
+      "QatlibQuantumSimulation.Papers.CommutLCHS26.QuadratureCmp.TruncationGap"
+    ],
+    "supplemental_results": 405,
+    "theorems": 1061,
+    "title": "Linear Combination of Hamiltonian Simulation with Commutator Scaling",
+    "year": "2026"
+  },
+  "CompQSPBernt25": {
+    "arxiv_id": "2406.04246",
+    "authors": [
+      "Bjorn K. Berntson",
+      "Christoph Sünderhauf"
+    ],
+    "cited_by": [],
+    "claims": 21,
+    "file": "metadata/papers/CompQSPBernt25.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.CompQSPBernt25.MainResults.BoundaryRoot",
+      "QatlibQuantumSimulation.Papers.CompQSPBernt25.MainResults.ChebyshevLaurent",
+      "QatlibQuantumSimulation.Papers.CompQSPBernt25.MainResults.ExteriorSchwarz",
+      "QatlibQuantumSimulation.Papers.CompQSPBernt25.MainResults.FftArithmetic",
+      "QatlibQuantumSimulation.Papers.CompQSPBernt25.MainResults.FftGrid",
+      "QatlibQuantumSimulation.Papers.CompQSPBernt25.MainResults.FftUnitarityScale",
+      "QatlibQuantumSimulation.Papers.CompQSPBernt25.MainResults.GQSPMatrix",
+      "QatlibQuantumSimulation.Papers.CompQSPBernt25.MainResults.LaurentInputCompression",
+      "QatlibQuantumSimulation.Papers.CompQSPBernt25.MainResults.RealComplement",
+      "QatlibQuantumSimulation.Papers.CompQSPBernt25.MainResults.RealLaurentSynthesis",
+      "QatlibQuantumSimulation.Papers.CompQSPBernt25.MainResults.RealQspTheorem",
+      "QatlibQuantumSimulation.Papers.CompQSPBernt25.MainResults.RootPhaseCount",
+      "QatlibQuantumSimulation.Papers.CompQSPBernt25.MainResults.RootTransfer",
+      "QatlibQuantumSimulation.Papers.CompQSPBernt25.MainResults.SchwarzPV",
+      "QatlibQuantumSimulation.Papers.CompQSPBernt25.MainResults.SimpleCircleRoot"
+    ],
+    "supplemental_results": 11,
+    "theorems": 99,
+    "title": "Complementary polynomials in quantum signal processing",
+    "year": "2025"
+  },
+  "ContourMatFun21": {
+    "arxiv_id": "2106.08076",
+    "authors": [
+      "Souichi Takahira",
+      "Asuka Ohashi",
+      "Tomohiro Sogabe",
+      "Tsuyoshi Sasaki Usuda"
+    ],
+    "cited_by": [
+      "Cbmd26",
+      "CommutLCHS26",
+      "ContourSim25",
+      "ResolventQPE24"
+    ],
+    "claims": 28,
+    "file": "metadata/papers/ContourMatFun21.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.ContourMatFun21.MainResults.BasicOps.BasicOperations",
+      "QatlibQuantumSimulation.Papers.ContourMatFun21.MainResults.Common.BlockEncodingDefs",
+      "QatlibQuantumSimulation.Papers.ContourMatFun21.MainResults.Diagonal.DiagonalEncoding",
+      "QatlibQuantumSimulation.Papers.ContourMatFun21.MainResults.Inverse.InverseExtension",
+      "QatlibQuantumSimulation.Papers.ContourMatFun21.MainResults.InverseRecovery"
+    ],
+    "supplemental_results": 1,
+    "theorems": 11,
+    "title": "Quantum Algorithms based on the Block-Encoding Framework for Matrix Functions by Contour Integrals",
+    "year": "2021"
+  },
+  "ContourQET26": {
+    "arxiv_id": "2601.11959",
+    "authors": [
+      "Shan Jiang",
+      "Dong An"
+    ],
+    "cited_by": [
+      "Cbmd26",
+      "CommutLCHS26",
+      "ContourSim25",
+      "EigTransform26"
+    ],
+    "claims": 8,
+    "file": "metadata/papers/ContourQET26.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.ContourQET26.EigenTransform.SourceContourCalculus",
+      "QatlibQuantumSimulation.Papers.ContourQET26.EigenTransform.SourceDissipative",
+      "QatlibQuantumSimulation.Papers.ContourQET26.EigenTransform.SourcePerturbation",
+      "QatlibQuantumSimulation.Papers.ContourQET26.ObservableEst.SourceSampling"
+    ],
+    "supplemental_results": 13,
+    "theorems": 17,
+    "title": "Contour-integral based quantum eigenvalue transformation: analysis and applications",
+    "year": "2026"
+  },
+  "ContourSim25": {
+    "arxiv_id": "2511.10267",
+    "authors": [
+      "Chao Wang",
+      "Huan-Yu Liu",
+      "Cheng Xue",
+      "Xi-Ning Zhuang",
+      "Menghan Dou",
+      "Zhao-Yun Chen",
+      "Guo-Ping Guo"
+    ],
+    "cited_by": [],
+    "claims": 30,
+    "doi": "10.1088/2058-9565/ae7b7e",
+    "file": "metadata/papers/ContourSim25.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.ContourSim25.AiryDyn.CubicProjection",
+      "QatlibQuantumSimulation.Papers.ContourSim25.ContourSeries.MatrixCauchy",
+      "QatlibQuantumSimulation.Papers.ContourSim25.LcuCircuit.CorrectedLCU",
+      "QatlibQuantumSimulation.Papers.ContourSim25.LcuCircuit.PhaseCounter",
+      "QatlibQuantumSimulation.Papers.ContourSim25.LcuCircuit.PrepareSandwich"
+    ],
+    "supplemental_results": 0,
+    "theorems": 34,
+    "title": "Quantum Simulation of Non-Hermitian Special Functions and Dynamics via Contour-based Matrix Decomposition",
+    "year": "2025"
+  },
+  "DenseOutSim26": {
+    "arxiv_id": "2609.40094",
+    "authors": [
+      "Songqinghao Yang",
+      "Chang Liu",
+      "Junkai Wang",
+      "Jingxuan Zhang",
+      "Jin-Peng Liu"
+    ],
+    "cited_by": [],
+    "claims": 27,
+    "file": "metadata/papers/DenseOutSim26.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.DenseOutSim26.FreeTruncation.Core.DenseOutput",
+      "QatlibQuantumSimulation.Papers.DenseOutSim26.FreeTruncation.FiniteL2",
+      "QatlibQuantumSimulation.Papers.DenseOutSim26.FreeTruncation.FreeLightCone.NormBoundIntegral",
+      "QatlibQuantumSimulation.Papers.DenseOutSim26.FreeTruncation.FreeLightCone.QueryComplexity",
+      "QatlibQuantumSimulation.Papers.DenseOutSim26.FreeTruncation.FreeLightCone.TruncationError",
+      "QatlibQuantumSimulation.Papers.DenseOutSim26.FreeTruncation.InteractingFermions.TruncationBound",
+      "QatlibQuantumSimulation.Papers.DenseOutSim26.FreeTruncation.InteractionPicture.Threshold",
+      "QatlibQuantumSimulation.Papers.DenseOutSim26.FreeTruncation.Lindblad.GapError",
+      "QatlibQuantumSimulation.Papers.DenseOutSim26.FreeTruncation.LongRangeBosons.Truncation",
+      "QatlibQuantumSimulation.Papers.DenseOutSim26.FreeTruncation.ResourceBounds.Estimation",
+      "QatlibQuantumSimulation.Papers.DenseOutSim26.FreeTruncation.Schwinger.OnSiteDiagonal",
+      "QatlibQuantumSimulation.Papers.DenseOutSim26.FreeTruncation.TranslationInvariant.Truncation"
+    ],
+    "supplemental_results": 15,
+    "theorems": 91,
+    "title": "Accelerating Quantum Dense-Output Simulation through Locality",
+    "year": "2026"
+  },
+  "DephaseDual26": {
+    "arxiv_id": "2601.06298",
+    "authors": [
+      "Sabrina Yue Wang",
+      "Raul A. Santos"
+    ],
+    "cited_by": [],
+    "claims": 5,
+    "file": "metadata/papers/DephaseDual26.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "Quantum algorithm for dephasing of coupled systems: decoupling and IQP duality",
+    "year": "2026"
+  },
+  "DilationSim23": {
+    "arxiv_id": "2311.15533",
+    "authors": [
+      "Zhiyan Ding",
+      "Xiantao Li",
+      "Lin Lin"
+    ],
+    "cited_by": [
+      "DephaseDual26",
+      "RandDiss24",
+      "RandLindblad24"
+    ],
+    "claims": 20,
+    "doi": "10.1103/prxquantum.5.020332",
+    "file": "metadata/papers/DilationSim23.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "Simulating Open Quantum Systems Using Hamiltonian Simulations",
+    "year": "2023"
+  },
+  "DiscreteClock22": {
+    "arxiv_id": "2203.11353",
+    "authors": [
+      "Jacob Watkins",
+      "Nathan Wiebe",
+      "Alessandro Roggero",
+      "Dean Lee"
+    ],
+    "cited_by": [
+      "CfqMagnus24",
+      "HighMagnus25",
+      "Oscillatory23",
+      "UnbiasedTDS22",
+      "UnifiedTDS24"
+    ],
+    "claims": 28,
+    "doi": "10.1103/prxquantum.5.040316",
+    "file": "metadata/papers/DiscreteClock22.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.DiscreteClock22.MainResults.ClockAccumulation",
+      "QatlibQuantumSimulation.Papers.DiscreteClock22.MainResults.ClockCompiled",
+      "QatlibQuantumSimulation.Papers.DiscreteClock22.MainResults.ClockContinuous",
+      "QatlibQuantumSimulation.Papers.DiscreteClock22.MainResults.ClockControlError",
+      "QatlibQuantumSimulation.Papers.DiscreteClock22.MainResults.ClockCutoff",
+      "QatlibQuantumSimulation.Papers.DiscreteClock22.MainResults.ClockCutoffLCU",
+      "QatlibQuantumSimulation.Papers.DiscreteClock22.MainResults.ClockCutoffTail",
+      "QatlibQuantumSimulation.Papers.DiscreteClock22.MainResults.ClockDifference",
+      "QatlibQuantumSimulation.Papers.DiscreteClock22.MainResults.ClockFourier",
+      "QatlibQuantumSimulation.Papers.DiscreteClock22.MainResults.ClockGaussian",
+      "QatlibQuantumSimulation.Papers.DiscreteClock22.MainResults.ClockJointCosts",
+      "QatlibQuantumSimulation.Papers.DiscreteClock22.MainResults.ClockJointLCU",
+      "QatlibQuantumSimulation.Papers.DiscreteClock22.MainResults.ClockMPF",
+      "QatlibQuantumSimulation.Papers.DiscreteClock22.MainResults.ClockMidpoint",
+      "QatlibQuantumSimulation.Papers.DiscreteClock22.MainResults.ClockNorm",
+      "QatlibQuantumSimulation.Papers.DiscreteClock22.MainResults.ClockSecondDifference",
+      "QatlibQuantumSimulation.Papers.DiscreteClock22.MainResults.ClockStep",
+      "QatlibQuantumSimulation.Papers.DiscreteClock22.MainResults.ClockThreshold",
+      "QatlibQuantumSimulation.Papers.DiscreteClock22.MainResults.ClockTransport",
+      "QatlibQuantumSimulation.Papers.DiscreteClock22.MainResults.ClockTrotter",
+      "QatlibQuantumSimulation.Papers.DiscreteClock22.MainResults.ClockWindow",
+      "QatlibQuantumSimulation.Papers.DiscreteClock22.MainResults.ControlledPropagator",
+      "QatlibQuantumSimulation.Papers.DiscreteClock22.MainResults.GaussianMesh",
+      "QatlibQuantumSimulation.Papers.DiscreteClock22.MainResults.GaussianMove",
+      "QatlibQuantumSimulation.Papers.DiscreteClock22.MainResults.GaussianTail"
+    ],
+    "supplemental_results": 17,
+    "theorems": 78,
+    "title": "Time Dependent Hamiltonian Simulation Using Discrete Clock Constructions",
+    "year": "2022"
+  },
+  "DissipVarFw26": {
+    "arxiv_id": "2605.25841",
+    "authors": [
+      "Yuan Yao",
+      "Ruipeng Xing",
+      "Yongjian Gu",
+      "Yiming Huang",
+      "Xiao Yuan"
+    ],
+    "cited_by": [],
+    "claims": 7,
+    "file": "metadata/papers/DissipVarFw26.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.DissipVarFw26.FrameworkCost.Convergence",
+      "QatlibQuantumSimulation.Papers.DissipVarFw26.FrameworkCost.Descent",
+      "QatlibQuantumSimulation.Papers.DissipVarFw26.FrameworkCost.GlobalPL",
+      "QatlibQuantumSimulation.Papers.DissipVarFw26.FrameworkCost.PL",
+      "QatlibQuantumSimulation.Papers.DissipVarFw26.FrameworkCost.ResetLayer",
+      "QatlibQuantumSimulation.Papers.DissipVarFw26.FrameworkCost.Separation.FiniteTrajectory",
+      "QatlibQuantumSimulation.Papers.DissipVarFw26.FrameworkCost.Separation.TrajectorySeparation"
+    ],
+    "supplemental_results": 7,
+    "theorems": 33,
+    "title": "A Variational Dissipative Framework for Quantum Algorithms",
+    "year": "2026"
+  },
+  "EigTransform26": {
+    "arxiv_id": "2607.25812",
+    "authors": [
+      "Yanqiao Wang",
+      "Yixuan Liang",
+      "Hongjia Chen",
+      "Jin-Peng Liu"
+    ],
+    "cited_by": [],
+    "claims": 90,
+    "file": "metadata/papers/EigTransform26.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.EigTransform26.Representation.Normalization",
+      "QatlibQuantumSimulation.Papers.EigTransform26.Representation.SourceModel",
+      "QatlibQuantumSimulation.Papers.EigTransform26.Representation.SourceNormalization",
+      "QatlibQuantumSimulation.Papers.EigTransform26.Representation.SourceRepresentation",
+      "QatlibQuantumSimulation.Papers.EigTransform26.WeylCalculus.AngularProjection",
+      "QatlibQuantumSimulation.Papers.EigTransform26.WeylCircuit.AngleDilation",
+      "QatlibQuantumSimulation.Papers.EigTransform26.WeylCircuit.SourceWeylCircuit"
+    ],
+    "supplemental_results": 2,
+    "theorems": 12,
+    "title": "Optimal Quantum Eigenvalue Transformation via Linear Combinations of Hermitian Matrices",
+    "year": "2026"
+  },
+  "EigenFilter19": {
+    "arxiv_id": "1910.14596",
+    "authors": [
+      "Lin Lin",
+      "Yu Tong"
+    ],
+    "cited_by": [
+      "EnsembleQSP26",
+      "GrandUnif21",
+      "LinDynamics23"
+    ],
+    "claims": 33,
+    "file": "metadata/papers/EigenFilter19.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.EigenFilter19.MainResults.ChebyshevGrowth",
+      "QatlibQuantumSimulation.Papers.EigenFilter19.MainResults.SourceChebyshevBound",
+      "QatlibQuantumSimulation.Papers.EigenFilter19.MainResults.SourceLinearSolve",
+      "QatlibQuantumSimulation.Papers.EigenFilter19.MainResults.SourceMinimax",
+      "QatlibQuantumSimulation.Papers.EigenFilter19.MainResults.SourceOverlap",
+      "QatlibQuantumSimulation.Papers.EigenFilter19.MainResults.SourceProductInequality",
+      "QatlibQuantumSimulation.Papers.EigenFilter19.MainResults.SourceQSVT"
+    ],
+    "supplemental_results": 3,
+    "theorems": 10,
+    "title": "Optimal polynomial based quantum eigenstate filtering with application to solving quantum linear systems",
+    "year": "2019"
+  },
+  "EnsembleQSP26": {
+    "arxiv_id": "2601.20073",
+    "authors": [
+      "Suying Liu",
+      "Yulong Dong",
+      "Dong An",
+      "Murphy Yuezhen Niu"
+    ],
+    "cited_by": [],
+    "claims": 9,
+    "file": "metadata/papers/EnsembleQSP26.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.EnsembleQSP26.EnsembleQSP.Definitions",
+      "QatlibQuantumSimulation.Papers.EnsembleQSP26.EnsembleQSP.SourceModel",
+      "QatlibQuantumSimulation.Papers.EnsembleQSP26.EnsembleQSP.Theorem12",
+      "QatlibQuantumSimulation.Papers.EnsembleQSP26.EnsembleQSP.Theorem14",
+      "QatlibQuantumSimulation.Papers.EnsembleQSP26.EnsembleQSP.Theorem15",
+      "QatlibQuantumSimulation.Papers.EnsembleQSP26.EnsembleQSP.Theorem17",
+      "QatlibQuantumSimulation.Papers.EnsembleQSP26.EnsembleQSP.Theorem18",
+      "QatlibQuantumSimulation.Papers.EnsembleQSP26.EnsembleQSP.Theorem19"
+    ],
+    "supplemental_results": 0,
+    "theorems": 36,
+    "title": "Ensemble-Based Quantum Signal Processing for Error Mitigation",
+    "year": "2026"
+  },
+  "EntangleSim24": {
+    "arxiv_id": "2406.02379",
+    "authors": [
+      "Qi Zhao",
+      "You Zhou",
+      "Andrew M. Childs"
+    ],
+    "cited_by": [
+      "HighMagnus25",
+      "LowEnergyPF25",
+      "RandDepth24"
+    ],
+    "claims": 15,
+    "doi": "10.1038/s41567-025-02945-2",
+    "file": "metadata/papers/EntangleSim24.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "Entanglement accelerates quantum simulation",
+    "year": "2024"
+  },
+  "FastRandOpen26": {
+    "arxiv_id": "2610.05288",
+    "authors": [
+      "Youngjin Seo",
+      "Dhrumil Patel",
+      "Hyukjoon Kwon",
+      "Mark M. Wilde"
+    ],
+    "cited_by": [],
+    "claims": 18,
+    "file": "metadata/papers/FastRandOpen26.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 4,
+    "title": "Fast Random Compilers for Time-Dependent and Time-Independent Lindbladian Simulation",
+    "year": "2026"
+  },
+  "GibbsSampl26": {
+    "arxiv_id": "2604.22996",
+    "authors": [
+      "Jiaqi Leng",
+      "Jiaqing Jiang",
+      "Lin Lin"
+    ],
+    "cited_by": [],
+    "claims": 13,
+    "file": "metadata/papers/GibbsSampl26.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.GibbsSampl26.MainResults.FullPauliPhysicalSource",
+      "QatlibQuantumSimulation.Papers.GibbsSampl26.MainResults.GibbsSourceSpectral",
+      "QatlibQuantumSimulation.Papers.GibbsSampl26.MainResults.SourceModel"
+    ],
+    "supplemental_results": 11,
+    "theorems": 20,
+    "title": "Accelerating quantum Gibbs sampling without quantum walks",
+    "year": "2026"
+  },
+  "GibbsSampling25": {
+    "arxiv_id": "2412.01732",
+    "authors": [
+      "Ángela Capel",
+      "Paul Gondolf",
+      "Jan Kochanowski",
+      "Cambyse Rouzé"
+    ],
+    "cited_by": [],
+    "claims": 18,
+    "file": "metadata/papers/GibbsSampling25.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.GibbsSampling25.MainResults.CoarseGraining.CoarseGrainingResults",
+      "QatlibQuantumSimulation.Papers.GibbsSampling25.MainResults.CoarseGraining.DegenerateCoarseGraining",
+      "QatlibQuantumSimulation.Papers.GibbsSampling25.MainResults.Entropy.WeakApproximateTensorization",
+      "QatlibQuantumSimulation.Papers.GibbsSampling25.MainResults.Entropy.WeakEntropyFactorization",
+      "QatlibQuantumSimulation.Papers.GibbsSampling25.MainResults.Entropy.WeakEntropyFactorizationReduction",
+      "QatlibQuantumSimulation.Papers.GibbsSampling25.MainResults.LocalDavies.LocalEntropyBounds",
+      "QatlibQuantumSimulation.Papers.GibbsSampling25.MainResults.Mcmi.EffectiveInteractionDecay",
+      "QatlibQuantumSimulation.Papers.GibbsSampling25.MainResults.Mcmi.McmiDecay",
+      "QatlibQuantumSimulation.Papers.GibbsSampling25.MainResults.Mcmi.UniformDecayFromLemmaD1",
+      "QatlibQuantumSimulation.Papers.GibbsSampling25.MainResults.Mixing.TransportCost",
+      "QatlibQuantumSimulation.Papers.GibbsSampling25.MainResults.Mixing.WeakMlsiMixing",
+      "QatlibQuantumSimulation.Papers.GibbsSampling25.MainResults.Model.SourceModel",
+      "QatlibQuantumSimulation.Papers.GibbsSampling25.MainResults.Sampling.SamplingAlgorithm"
+    ],
+    "supplemental_results": 7,
+    "theorems": 32,
+    "title": "Quasi-optimal sampling from Gibbs states via non-commutative optimal transport metrics",
+    "year": "2025"
+  },
+  "GrandUnif21": {
+    "arxiv_id": "2105.02859",
+    "authors": [
+      "John M. Martyn",
+      "Zane M. Rossi",
+      "Andrew K. Tan",
+      "Isaac L. Chuang"
+    ],
+    "cited_by": [
+      "ContourMatFun21",
+      "HybridPic21",
+      "HybridQdrift23",
+      "LowEnergyPF25"
+    ],
+    "claims": 37,
+    "file": "metadata/papers/GrandUnif21.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.GrandUnif21.MainResults.AmplitudeAmplification.SourceTheorem02",
+      "QatlibQuantumSimulation.Papers.GrandUnif21.MainResults.BernoulliIdentification.AffinityBound",
+      "QatlibQuantumSimulation.Papers.GrandUnif21.MainResults.BernoulliIdentification.SourceLemma05",
+      "QatlibQuantumSimulation.Papers.GrandUnif21.MainResults.EigenvalueTransformation.SourceTheorem03",
+      "QatlibQuantumSimulation.Papers.GrandUnif21.MainResults.PhaseEstimation.DeltaRegion",
+      "QatlibQuantumSimulation.Papers.GrandUnif21.MainResults.PhaseEstimation.SourceLemma11",
+      "QatlibQuantumSimulation.Papers.GrandUnif21.MainResults.PhaseEstimation.SourceLemma12",
+      "QatlibQuantumSimulation.Papers.GrandUnif21.MainResults.PhaseEstimation.SourceLemma13",
+      "QatlibQuantumSimulation.Papers.GrandUnif21.MainResults.PhaseEstimation.SourceModel",
+      "QatlibQuantumSimulation.Papers.GrandUnif21.MainResults.PhaseEstimation.SourceTheorem06",
+      "QatlibQuantumSimulation.Papers.GrandUnif21.MainResults.PhaseEstimation.SourceTheorem07",
+      "QatlibQuantumSimulation.Papers.GrandUnif21.MainResults.PhaseEstimation.SourceTheorem08",
+      "QatlibQuantumSimulation.Papers.GrandUnif21.MainResults.QuantumSignalProcessing.SourceTheorem01",
+      "QatlibQuantumSimulation.Papers.GrandUnif21.MainResults.SingularValueTransformation.SourceTheorem04"
+    ],
+    "supplemental_results": 4,
+    "theorems": 46,
+    "title": "A Grand Unification of Quantum Algorithms",
+    "year": "2021"
+  },
+  "GridMagnus25": {
+    "arxiv_id": "2502.20255",
+    "authors": [
+      "Yonah Borns-Weil",
+      "Di Fang",
+      "Jiaqi Zhang"
+    ],
+    "cited_by": [
+      "HighMagnus25"
+    ],
+    "claims": 5,
+    "doi": "10.1007/s00220-025-05531-y",
+    "file": "metadata/papers/GridMagnus25.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "Discrete Superconvergence Analysis for Quantum Magnus Algorithms of Unbounded Hamiltonian Simulation",
+    "year": "2025"
+  },
+  "GroundState08": {
+    "arxiv_id": "0809.2705",
+    "authors": [
+      "David Poulin",
+      "Pawel Wocjan"
+    ],
+    "cited_by": [
+      "QChemSim10"
+    ],
+    "claims": 6,
+    "file": "metadata/papers/GroundState08.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.GroundState08.MainResults.FilterAnalysis",
+      "QatlibQuantumSimulation.Papers.GroundState08.MainResults.FilterTail",
+      "QatlibQuantumSimulation.Papers.GroundState08.MainResults.MomentumInnerProduct",
+      "QatlibQuantumSimulation.Papers.GroundState08.MainResults.NaiveFailure",
+      "QatlibQuantumSimulation.Papers.GroundState08.MainResults.QmaWitness",
+      "QatlibQuantumSimulation.Papers.GroundState08.MainResults.Thermal"
+    ],
+    "supplemental_results": 10,
+    "theorems": 38,
+    "title": "Preparing ground states of quantum many-body systems on a quantum computer",
+    "year": "2008"
+  },
+  "HamEfficiency10": {
+    "arxiv_id": "1005.1318",
+    "authors": [
+      "Anargyros Papageorgiou",
+      "Chi Zhang"
+    ],
+    "cited_by": [],
+    "claims": 9,
+    "file": "metadata/papers/HamEfficiency10.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.HamEfficiency10.OrderSelection.IntegerChoice",
+      "QatlibQuantumSimulation.Papers.HamEfficiency10.SecondNormError.ModelAudit",
+      "QatlibQuantumSimulation.Papers.HamEfficiency10.SecondNormError.ScheduleAudit",
+      "QatlibQuantumSimulation.Papers.HamEfficiency10.SuzukiWord.MergedWord",
+      "QatlibQuantumSimulation.Papers.HamEfficiency10.SuzukiWord.SourceDefinitions",
+      "QatlibQuantumSimulation.Papers.HamEfficiency10.SuzukiWord.SourceMass",
+      "QatlibQuantumSimulation.Papers.HamEfficiency10.SuzukiWord.SourceRecursive"
+    ],
+    "supplemental_results": 5,
+    "theorems": 34,
+    "title": "On the Efficiency of Quantum Algorithms for Hamiltonian Simulation",
+    "year": "2010"
+  },
+  "HamInversion26": {
+    "arxiv_id": "2607.29382",
+    "authors": [
+      "Jizhe Lai",
+      "Mingrui Jing",
+      "Erdong Huang",
+      "Xin Wang"
+    ],
+    "cited_by": [],
+    "claims": 30,
+    "file": "metadata/papers/HamInversion26.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.HamInversion26.SpinInversion.Compilation.LoadCompression",
+      "QatlibQuantumSimulation.Papers.HamInversion26.SpinInversion.Compilation.MultiplicityCompilation",
+      "QatlibQuantumSimulation.Papers.HamInversion26.SpinInversion.Compilation.ScalarCertification",
+      "QatlibQuantumSimulation.Papers.HamInversion26.SpinInversion.Model.Blocks",
+      "QatlibQuantumSimulation.Papers.HamInversion26.SpinInversion.Model.OracleWord",
+      "QatlibQuantumSimulation.Papers.HamInversion26.SpinInversion.Physics.CollectiveSectorBound",
+      "QatlibQuantumSimulation.Papers.HamInversion26.SpinInversion.Physics.PassiveLink",
+      "QatlibQuantumSimulation.Papers.HamInversion26.SpinInversion.Physics.SectorDimension",
+      "QatlibQuantumSimulation.Papers.HamInversion26.SpinInversion.SpectralRouting",
+      "QatlibQuantumSimulation.Papers.HamInversion26.SpinInversion.SpectralSumset.Basic",
+      "QatlibQuantumSimulation.Papers.HamInversion26.SpinInversion.SpectralSumset.CountMatrix",
+      "QatlibQuantumSimulation.Papers.HamInversion26.SpinInversion.SpectralSumset.Source",
+      "QatlibQuantumSimulation.Papers.HamInversion26.SpinInversion.SpectralSumset.SpectralRoute",
+      "QatlibQuantumSimulation.Papers.HamInversion26.SpinInversion.SpectralTwirl.CyclicShiftTwirl"
+    ],
+    "supplemental_results": 43,
+    "theorems": 65,
+    "title": "Algebraic Speedups for Exact Inversion of Hamiltonian Evolutions",
+    "year": "2026"
+  },
+  "HighMagnus25": {
+    "arxiv_id": "2509.06054",
+    "authors": [
+      "Di Fang",
+      "Diyi Liu",
+      "Shuchen Zhu"
+    ],
+    "cited_by": [
+      "GridMagnus25"
+    ],
+    "claims": 6,
+    "doi": "10.1038/s41534-026-01385-x",
+    "file": "metadata/papers/HighMagnus25.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "High-order Magnus Expansion for Hamiltonian Simulation",
+    "year": "2025"
+  },
+  "HybridPic21": {
+    "arxiv_id": "2109.03308",
+    "authors": [
+      "Abhishek Rajput",
+      "Alessandro Roggero",
+      "Nathan Wiebe"
+    ],
+    "cited_by": [
+      "HighMagnus25",
+      "LocalMagnus24",
+      "QHop21",
+      "RandCompHO23",
+      "UnbiasedTDS22"
+    ],
+    "claims": 19,
+    "doi": "10.22331/q-2022-08-17-780",
+    "file": "metadata/papers/HybridPic21.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Hybridized Methods for Quantum Simulation in the Interaction Picture",
+    "year": "2021"
+  },
+  "HybridQdrift23": {
+    "arxiv_id": "2306.16572",
+    "authors": [
+      "Matthew Pocrnic",
+      "Matthew Hagan",
+      "Juan Carrasquilla",
+      "Dvira Segal",
+      "Nathan Wiebe"
+    ],
+    "cited_by": [],
+    "claims": 17,
+    "doi": "10.1103/physrevresearch.6.013224",
+    "file": "metadata/papers/HybridQdrift23.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 5,
+    "title": "Composite QDrift-Product Formulas for Quantum and Classical Simulations in Real and Imaginary Time",
+    "year": "2023"
+  },
+  "InfiniteQSP26": {
+    "arxiv_id": "2407.05634",
+    "authors": [
+      "Michel Alexis",
+      "Lin Lin",
+      "Gevorg Mnatsakanyan",
+      "Christoph Thiele",
+      "Jiasu Wang"
+    ],
+    "cited_by": [],
+    "claims": 25,
+    "file": "metadata/papers/InfiniteQSP26.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.InfiniteQSP26.MainResults",
+      "QatlibQuantumSimulation.Papers.InfiniteQSP26.MainResults.HankelSystem"
+    ],
+    "supplemental_results": 1,
+    "theorems": 20,
+    "title": "Infinite quantum signal processing for arbitrary Szegő functions",
+    "year": "2026"
+  },
+  "InterfTrott19": {
+    "arxiv_id": "1912.11047",
+    "authors": [
+      "Minh C. Tran",
+      "Su-Kuan Chu",
+      "Yuan Su",
+      "Andrew M. Childs",
+      "Alexey V. Gorshkov"
+    ],
+    "cited_by": [
+      "EntangleSim24",
+      "GridMagnus25",
+      "MagnusSup24",
+      "QHop21",
+      "RandDepth24"
+    ],
+    "claims": 11,
+    "doi": "10.1103/physrevlett.124.220502",
+    "file": "metadata/papers/InterfTrott19.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 5,
+    "title": "Destructive Error Interference in Product-Formula Lattice Simulation",
+    "year": "2019"
+  },
+  "InvFFTSU2Ni25": {
+    "arxiv_id": "2505.12615",
+    "authors": [
+      "Hongkang Ni",
+      "Rahul Sarkar",
+      "Lexing Ying",
+      "Lin Lin"
+    ],
+    "cited_by": [],
+    "claims": 24,
+    "file": "metadata/papers/InvFFTSU2Ni25.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.InvFFTSU2Ni25.MainResults.InverseFast.InverseFast",
+      "QatlibQuantumSimulation.Papers.InvFFTSU2Ni25.MainResults.LayerCoefficientBounds",
+      "QatlibQuantumSimulation.Papers.InvFFTSU2Ni25.MainResults.SourceModel.SourceModel",
+      "QatlibQuantumSimulation.Papers.InvFFTSU2Ni25.NlfftPipeline.Algorithm1FiniteInve",
+      "QatlibQuantumSimulation.Papers.InvFFTSU2Ni25.NlfftPipeline.Algorithm1FiniteStat",
+      "QatlibQuantumSimulation.Papers.InvFFTSU2Ni25.NlfftPipeline.Algorithm1Inve",
+      "QatlibQuantumSimulation.Papers.InvFFTSU2Ni25.NlfftPipeline.Algorithm1Stat",
+      "QatlibQuantumSimulation.Papers.InvFFTSU2Ni25.NlfftPipeline.Lemma22Inve",
+      "QatlibQuantumSimulation.Papers.InvFFTSU2Ni25.NlfftPipeline.Lemma22Stat"
+    ],
+    "supplemental_results": 1,
+    "theorems": 18,
+    "title": "Inverse nonlinear fast Fourier transform on SU(2) with applications to quantum signal processing",
+    "year": "2025"
+  },
+  "IterativeQSP23": {
+    "arxiv_id": "2307.12468",
+    "authors": [
+      "Yulong Dong",
+      "Lin Lin",
+      "Hongkang Ni",
+      "Jiasu Wang"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "file": "metadata/papers/IterativeQSP23.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.IterativeQSP23.MainResults.Jacobian",
+      "QatlibQuantumSimulation.Papers.IterativeQSP23.MainResults.MpsJacobian",
+      "QatlibQuantumSimulation.Papers.IterativeQSP23.MainResults.NewtonBounds",
+      "QatlibQuantumSimulation.Papers.IterativeQSP23.MainResults.SymmetricQSPReal"
+    ],
+    "supplemental_results": 3,
+    "theorems": 21,
+    "title": "Robust iterative method for symmetric quantum signal processing in all parameter regimes",
+    "year": "2023"
+  },
+  "LaplaceEigen24": {
+    "arxiv_id": "2411.04010",
+    "authors": [
+      "Dong An",
+      "Andrew M. Childs",
+      "Lin Lin",
+      "Lexing Ying"
+    ],
+    "cited_by": [
+      "Cbmd26",
+      "CommutLCHS26",
+      "ContourSim25",
+      "LinNonunitary25"
+    ],
+    "claims": 29,
+    "file": "metadata/papers/LaplaceEigen24.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.LaplaceEigen24.MainResults.BlockError",
+      "QatlibQuantumSimulation.Papers.LaplaceEigen24.MainResults.Discretization",
+      "QatlibQuantumSimulation.Papers.LaplaceEigen24.MainResults.LeftGridError",
+      "QatlibQuantumSimulation.Papers.LaplaceEigen24.MainResults.Representation.LaplaceRepresentation",
+      "QatlibQuantumSimulation.Papers.LaplaceEigen24.MainResults.SeriesLaplace",
+      "QatlibQuantumSimulation.Papers.LaplaceEigen24.MainResults.SourceModel"
+    ],
+    "supplemental_results": 1,
+    "theorems": 11,
+    "title": "Laplace transform based quantum eigenvalue transformation via linear combination of Hamiltonian simulation",
+    "year": "2024"
+  },
+  "LinDynamics23": {
+    "arxiv_id": "2312.03916",
+    "authors": [
+      "Dong An",
+      "Andrew M. Childs",
+      "Lin Lin"
+    ],
+    "cited_by": [
+      "Cbmd26",
+      "CommutLCHS26",
+      "ContourSim25",
+      "LaplaceEigen24",
+      "LinNonunitary25",
+      "SlowHamSim26"
+    ],
+    "claims": 28,
+    "file": "metadata/papers/LinDynamics23.json",
+    "modules": [
+      "Qatlib.Papers.LinDynamics23.Kernel.ActualUnitaryTruncation",
+      "QatlibQuantumSimulation.Papers.LinDynamics23.DiscreteObs.CompositeGaussContracts",
+      "QatlibQuantumSimulation.Papers.LinDynamics23.DiscreteObs.DiscreteLchsCost",
+      "QatlibQuantumSimulation.Papers.LinDynamics23.DiscreteObs.Lemma11CompositeGaussRestricted",
+      "QatlibQuantumSimulation.Papers.LinDynamics23.DiscreteObs.Proposition20HybridObservableBiasQuan",
+      "QatlibQuantumSimulation.Papers.LinDynamics23.DiscreteObs.Proposition20HybridObservableBiasStat",
+      "QatlibQuantumSimulation.Papers.LinDynamics23.DiscreteObs.Proposition20HybridObservableEstDefs",
+      "QatlibQuantumSimulation.Papers.LinDynamics23.DiscreteObs.Proposition20HybridObservableEstQuan",
+      "QatlibQuantumSimulation.Papers.LinDynamics23.DiscreteObs.Proposition20HybridObservableEstStat",
+      "QatlibQuantumSimulation.Papers.LinDynamics23.DiscreteObs.Theorem15DiscreteSkeletonCounterex",
+      "QatlibQuantumSimulation.Papers.LinDynamics23.DiscreteObs.Theorem15DiscreteSkeletonQuan",
+      "QatlibQuantumSimulation.Papers.LinDynamics23.DiscreteObs.Theorem15DiscreteSkeletonStat",
+      "QatlibQuantumSimulation.Papers.LinDynamics23.LchsRep.Lemma22Contraction",
+      "QatlibQuantumSimulation.Papers.LinDynamics23.Quadrature.Lemma14SourceMass"
+    ],
+    "supplemental_results": 4,
+    "theorems": 41,
+    "title": "Quantum algorithm for linear non-unitary dynamics with near-optimal dependence on all parameters",
+    "year": "2023"
+  },
+  "LinNonunitary25": {
+    "arxiv_id": "2508.19238",
+    "authors": [
+      "Guang Hao Low",
+      "Rolando D. Somma"
+    ],
+    "cited_by": [
+      "Cbmd26",
+      "CommutLCHS26",
+      "ContourSim25",
+      "EigTransform26",
+      "LinDynamics23",
+      "SlowHamSim26"
+    ],
+    "claims": 33,
+    "file": "metadata/papers/LinNonunitary25.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.LinNonunitary25.MainResults.Basic",
+      "QatlibQuantumSimulation.Papers.LinNonunitary25.MainResults.GaussianKernelBounds",
+      "QatlibQuantumSimulation.Papers.LinNonunitary25.MainResults.SymmetricNormalization"
+    ],
+    "supplemental_results": 3,
+    "theorems": 9,
+    "title": "Optimal quantum simulation of linear non-unitary dynamics",
+    "year": "2025"
+  },
+  "LindbladBM24": {
+    "arxiv_id": "2406.12748",
+    "authors": [
+      "Evan Borras",
+      "Milad Marvian"
+    ],
+    "cited_by": [
+      "DephaseDual26",
+      "FastRandOpen26",
+      "RandLindblad24"
+    ],
+    "claims": 13,
+    "doi": "10.1103/physrevresearch.7.023076",
+    "file": "metadata/papers/LindbladBM24.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "A quantum algorithm to simulate Lindblad master equations",
+    "year": "2024"
+  },
+  "LindbladHO22": {
+    "arxiv_id": "2212.02051",
+    "authors": [
+      "Xiantao Li",
+      "Chunhao Wang"
+    ],
+    "cited_by": [
+      "DephaseDual26",
+      "DilationSim23",
+      "FastRandOpen26",
+      "LindbladBM24",
+      "QTraject25",
+      "RandLindblad24"
+    ],
+    "claims": 20,
+    "doi": "10.4230/lipics.icalp.2023.87",
+    "file": "metadata/papers/LindbladHO22.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Simulating Markovian open quantum systems using higher-order series expansion",
+    "year": "2022"
+  },
+  "LocalMagnus24": {
+    "arxiv_id": "2404.02966",
+    "authors": [
+      "Kunal Sharma",
+      "Minh C. Tran"
+    ],
+    "cited_by": [
+      "CfqMagnus24",
+      "HighMagnus25",
+      "RandDepth24",
+      "UnifiedTDS24"
+    ],
+    "claims": 5,
+    "file": "metadata/papers/LocalMagnus24.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Hamiltonian Simulation in the Interaction Picture Using the Magnus Expansion",
+    "year": "2024"
+  },
+  "LowEnergyPF25": {
+    "arxiv_id": "2504.20746",
+    "authors": [
+      "Kaoru Mizuta",
+      "Tomotaka Kuwahara"
+    ],
+    "cited_by": [],
+    "claims": 12,
+    "doi": "10.1103/q87n-5xhz",
+    "file": "metadata/papers/LowEnergyPF25.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Trotterization is substantially efficient for low-energy states",
+    "year": "2025"
+  },
+  "MPFZhuk23": {
+    "arxiv_id": "2306.12569",
+    "authors": [
+      "Sergiy Zhuk",
+      "Niall Robertson",
+      "Sergey Bravyi"
+    ],
+    "cited_by": [
+      "DiscreteClock22",
+      "LowEnergyPF25",
+      "RandDepth24"
+    ],
+    "claims": 21,
+    "doi": "10.1103/physrevresearch.6.033309",
+    "file": "metadata/papers/MPFZhuk23.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 5,
+    "title": "Trotter error bounds and dynamic multi-product formulas for Hamiltonian simulation",
+    "year": "2023"
+  },
+  "MagnusSup24": {
+    "arxiv_id": "2405.12925",
+    "authors": [
+      "Di Fang",
+      "Diyi Liu",
+      "Rahul Sarkar"
+    ],
+    "cited_by": [
+      "CfqMagnus24",
+      "GridMagnus25",
+      "HighMagnus25",
+      "UnifiedTDS24"
+    ],
+    "claims": 7,
+    "doi": "10.1007/s00220-025-05314-5",
+    "file": "metadata/papers/MagnusSup24.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Time-dependent Hamiltonian Simulation via Magnus Expansion: Algorithm and Superconvergence",
+    "year": "2024"
+  },
+  "NonAutonSim23": {
+    "arxiv_id": "2312.02817",
+    "authors": [
+      "Yu Cao",
+      "Shi Jin",
+      "Nana Liu"
+    ],
+    "cited_by": [
+      "CfqMagnus24",
+      "Oscillatory23",
+      "UnifiedTDS24"
+    ],
+    "claims": 16,
+    "doi": "10.1088/1751-8121/adb3fe",
+    "file": "metadata/papers/NonAutonSim23.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "Quantum simulation for time-dependent Hamiltonians -- with applications to non-autonomous ordinary and partial differential equations",
+    "year": "2023"
+  },
+  "NonSparseHam09": {
+    "arxiv_id": "0908.4398",
+    "authors": [
+      "Andrew M. Childs",
+      "Robin Kothari"
+    ],
+    "cited_by": [
+      "BlackBoxHam09",
+      "DephaseDual26",
+      "ProdFormula24",
+      "RealSpace22",
+      "SpectralAmp17",
+      "StarDecompSim10"
+    ],
+    "claims": 18,
+    "file": "metadata/papers/NonSparseHam09.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.NonSparseHam09.MainResults.AllOnesSpec",
+      "QatlibQuantumSimulation.Papers.NonSparseHam09.MainResults.C006Lemma3CirculantTail",
+      "QatlibQuantumSimulation.Papers.NonSparseHam09.MainResults.C007Lemma4PromiseProbability",
+      "QatlibQuantumSimulation.Papers.NonSparseHam09.MainResults.Defs",
+      "QatlibQuantumSimulation.Papers.NonSparseHam09.MainResults.Lemma2PromiseQuery",
+      "QatlibQuantumSimulation.Papers.NonSparseHam09.MainResults.Lemma3CirculantTail",
+      "QatlibQuantumSimulation.Papers.NonSparseHam09.MainResults.Lemma4PromiseProbability",
+      "QatlibQuantumSimulation.Papers.NonSparseHam09.MainResults.NormChain",
+      "QatlibQuantumSimulation.Papers.NonSparseHam09.MainResults.PromiseCount",
+      "QatlibQuantumSimulation.Papers.NonSparseHam09.MainResults.Prop1TreeGauge",
+      "QatlibQuantumSimulation.Papers.NonSparseHam09.MainResults.Prop2Arboricity",
+      "QatlibQuantumSimulation.Papers.NonSparseHam09.MainResults.StarAssembly",
+      "QatlibQuantumSimulation.Papers.NonSparseHam09.MainResults.StarEstimate",
+      "QatlibQuantumSimulation.Papers.NonSparseHam09.MainResults.Thm2WalkSimulation",
+      "QatlibQuantumSimulation.Papers.NonSparseHam09.MainResults.Thm3DenseLowerBound",
+      "QatlibQuantumSimulation.Papers.NonSparseHam09.MainResults.Thm4PhaseOracle",
+      "QatlibQuantumSimulation.Papers.NonSparseHam09.MainResults.TreeGaugeConstruction"
+    ],
+    "supplemental_results": 32,
+    "theorems": 114,
+    "title": "Limitations on the simulation of non-sparse Hamiltonians",
+    "year": "2009"
+  },
+  "OGPQAOAGoh25": {
+    "arxiv_id": "2404.06087",
+    "authors": [
+      "Mark Goh"
+    ],
+    "cited_by": [],
+    "claims": 11,
+    "file": "metadata/papers/OGPQAOAGoh25.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.OGPQAOAGoh25.MainResults.Model.SourceModel",
+      "QatlibQuantumSimulation.Papers.OGPQAOAGoh25.MainResults.NeighborhoodGrowth",
+      "QatlibQuantumSimulation.Papers.OGPQAOAGoh25.MainResults.OgpLandscape",
+      "QatlibQuantumSimulation.Papers.OGPQAOAGoh25.MainResults.QaoaValue",
+      "QatlibQuantumSimulation.Papers.OGPQAOAGoh25.MainResults.SourceCorollary121",
+      "QatlibQuantumSimulation.Papers.OGPQAOAGoh25.MainResults.SourceCorollary421",
+      "QatlibQuantumSimulation.Papers.OGPQAOAGoh25.MainResults.SourceCorollary422",
+      "QatlibQuantumSimulation.Papers.OGPQAOAGoh25.MainResults.SourceLemma44",
+      "QatlibQuantumSimulation.Papers.OGPQAOAGoh25.MainResults.SourceLemma45",
+      "QatlibQuantumSimulation.Papers.OGPQAOAGoh25.MainResults.SourceLemma46",
+      "QatlibQuantumSimulation.Papers.OGPQAOAGoh25.MainResults.SourceLemma47",
+      "QatlibQuantumSimulation.Papers.OGPQAOAGoh25.MainResults.SourceTheorem41",
+      "QatlibQuantumSimulation.Papers.OGPQAOAGoh25.MainResults.SourceTheorem42",
+      "QatlibQuantumSimulation.Papers.OGPQAOAGoh25.MainResults.StatementBank"
+    ],
+    "supplemental_results": 20,
+    "theorems": 39,
+    "title": "The Overlap Gap Property limits limit swapping in the QAOA",
+    "year": "2025"
+  },
+  "OrderedOpExp08": {
+    "arxiv_id": "0812.0562",
+    "authors": [
+      "Nathan Wiebe",
+      "Dominic W. Berry",
+      "Peter Hoyer",
+      "Barry C. Sanders"
+    ],
+    "cited_by": [
+      "BlackBoxHam09",
+      "CfqMagnus24",
+      "CommutLCHS26",
+      "HamEfficiency10",
+      "HighMagnus25",
+      "HybridPic21",
+      "LinDynamics23",
+      "LowEnergyPF25",
+      "MagnusSup24",
+      "NonAutonSim23",
+      "QHop21",
+      "RandMPF21",
+      "SlowHamSim26",
+      "TrotterError19",
+      "UnbiasedTDS22",
+      "UnboundedSim20",
+      "UnifiedTDS24"
+    ],
+    "claims": 15,
+    "doi": "10.1088/1751-8113/43/6/065203",
+    "file": "metadata/papers/OrderedOpExp08.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.OrderedOpExp08.MainResults.Defs",
+      "QatlibQuantumSimulation.Papers.OrderedOpExp08.MainResults.DerivativeRegularity",
+      "QatlibQuantumSimulation.Papers.OrderedOpExp08.MainResults.ErrorBounds",
+      "QatlibQuantumSimulation.Papers.OrderedOpExp08.MainResults.MainTheorem",
+      "QatlibQuantumSimulation.Papers.OrderedOpExp08.MainResults.OrderedEvolutionBridge",
+      "QatlibQuantumSimulation.Papers.OrderedOpExp08.MainResults.ProductNoise",
+      "QatlibQuantumSimulation.Papers.OrderedOpExp08.MainResults.SegmentSelection",
+      "QatlibQuantumSimulation.Papers.OrderedOpExp08.MainResults.SuzukiOrder",
+      "QatlibQuantumSimulation.Papers.OrderedOpExp08.MainResults.TaylorRemainder",
+      "QatlibQuantumSimulation.Papers.OrderedOpExp08.MainResults.TheoremCount"
+    ],
+    "supplemental_results": 7,
+    "theorems": 30,
+    "title": "Higher Order Decompositions of Ordered Operator Exponentials",
+    "year": "2008"
+  },
+  "Oscillatory23": {
+    "arxiv_id": "2312.08310",
+    "authors": [
+      "Guannan Chen",
+      "Mohammadali Foroozandeh",
+      "Chris Budd",
+      "Pranav Singh"
+    ],
+    "cited_by": [
+      "CfqMagnus24",
+      "LocalMagnus24",
+      "UnifiedTDS24"
+    ],
+    "claims": 15,
+    "file": "metadata/papers/Oscillatory23.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "Quantum simulation of highly-oscillatory many-body Hamiltonians for near-term devices",
+    "year": "2023"
+  },
+  "OverlapGapGoh26": {
+    "arxiv_id": "2609.35131",
+    "authors": [
+      "Mark Goh",
+      "Thorge Müller"
+    ],
+    "cited_by": [],
+    "claims": 16,
+    "file": "metadata/papers/OverlapGapGoh26.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.AmpDynamics.Assumption21",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.AmpDynamics.CostConvention",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.AmpDynamics.EuclideanRegularity",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.AmpDynamics.FiniteAmp",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.AmpDynamics.NormStability",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.AmpDynamics.Regularity",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.AmpDynamics.SpinReadoutL2",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.Experiments.OverlapRate",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianBounds.ActualGround",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianBounds.Endpoint.Consumer",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianBounds.Endpoint.GaussianMean",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianBounds.Endpoint.Independent",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianBounds.Endpoint.Scalar",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianBounds.Endpoint.SeedParity",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianBounds.Endpoint.Variance",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianBounds.FiniteFamily",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianBounds.FiniteTupleTail",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianBounds.FirstStep",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianBounds.GroundMoments",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianBounds.GroundTail",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianBounds.GroundTransport",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianBounds.LinearTail",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianBounds.LipschitzMoments",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianBounds.NormalizedNorm",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianBounds.RawMoments",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianBounds.Remainder.CollisionCount",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianBounds.Remainder.Comparison",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianBounds.Remainder.CubeRounding",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianBounds.Remainder.EntropyLimit",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianBounds.Remainder.FixedTail",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianBounds.Remainder.GridReduction",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianBounds.Remainder.Limit",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianBounds.Remainder.Supremum",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianBounds.SoftGround",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianBounds.TensorMoments",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianBounds.TensorNormProbability",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianModel.Interpolation",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianModel.NormRegion",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianModel.RawInput",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianModel.RawPath",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianModel.SpinPath",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.GaussianModel.Stationarity",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.MainResults.ActualMFContract",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.MainResults.BinaryNoGo",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.MainResults.CapacityBoundary",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.MainResults.OgpTail",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.MainResults.QuantumAnsatz",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.MainResults.RawNoGo",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.MainResults.SignRounding",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.OgpBridge.BinaryOverlap",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.OgpBridge.ContinuousPath",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.OgpBridge.DensityMargin",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.OgpBridge.GaussianObstruction",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.OgpBridge.MaximizingSpin",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.OgpBridge.SmallSpin",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.OgpBridge.SpinObstruction",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.Resources.ClauseBudget",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.Resources.Coherence",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.Resources.FourierSchedules",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.Resources.IndependentFaults",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.Resources.ParityGadget",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.SignReadout.GaussianTransfer",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.SpinDynamics.Clipping",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.SpinDynamics.Feedback",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.TensorModel.HeadField",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.TensorModel.SparseXorsat",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.TensorModel.TensorNorm",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.UniformGrid.AdaptiveEnergy",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.UniformGrid.AmpStability",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.UniformGrid.CubeGround",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.UniformGrid.EnergyModulus",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.UniformGrid.ExplicitGrid",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.UniformGrid.FixedInstance",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.UniformGrid.GaussianLocalization",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.UniformGrid.GroundPath",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.UniformGrid.Measurability",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.UniformGrid.RawEnergyNorm",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.UniformGrid.SpinEnergy",
+      "QatlibQuantumSimulation.Papers.OverlapGapGoh26.UniformGrid.SpinProbability"
+    ],
+    "supplemental_results": 87,
+    "theorems": 423,
+    "title": "The Overlap Gap Property: Separating Quantum and Quantum-Inspired Approximate Optimization Algorithms",
+    "year": "2026"
+  },
+  "PermDyson21": {
+    "arxiv_id": "2103.15334",
+    "authors": [
+      "Yi-Hsiang Chen",
+      "Amir Kalev",
+      "Itay Hen"
+    ],
+    "cited_by": [
+      "CfqMagnus24",
+      "FastRandOpen26",
+      "LocalMagnus24",
+      "Oscillatory23",
+      "QHop21",
+      "UnbiasedTDS22",
+      "UnifiedTDS24"
+    ],
+    "claims": 27,
+    "doi": "10.1103/prxquantum.2.030342",
+    "file": "metadata/papers/PermDyson21.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "Quantum algorithm for time-dependent Hamiltonian simulation by permutation expansion",
+    "year": "2021"
+  },
+  "PolyTransform26": {
+    "arxiv_id": "2610.08714",
+    "authors": [
+      "Zheyu Shen",
+      "Yusen Wu",
+      "Xiao Yuan",
+      "Xiao-Ming Zhang",
+      "Yukun Zhang"
+    ],
+    "cited_by": [],
+    "claims": 33,
+    "file": "metadata/papers/PolyTransform26.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.PolyTransform26.ResidualCert.Basic",
+      "QatlibQuantumSimulation.Papers.PolyTransform26.ResidualCert.CertificateGram",
+      "QatlibQuantumSimulation.Papers.PolyTransform26.ResidualCert.CertificateGramData",
+      "QatlibQuantumSimulation.Papers.PolyTransform26.ResidualCert.CoherentUse",
+      "QatlibQuantumSimulation.Papers.PolyTransform26.ResidualCert.QueryProductError",
+      "QatlibQuantumSimulation.Papers.PolyTransform26.ResidualCert.ResidualCertData",
+      "QatlibQuantumSimulation.Papers.PolyTransform26.ResidualCert.TransferExtraction",
+      "QatlibQuantumSimulation.Papers.PolyTransform26.ResidualCert.TransferExtractionData",
+      "QatlibQuantumSimulation.Papers.PolyTransform26.ResidualCert.TwoQueryTransfer",
+      "QatlibQuantumSimulation.Papers.PolyTransform26.RowAccessBound.DegreeStep"
+    ],
+    "supplemental_results": 20,
+    "theorems": 47,
+    "title": "Quantum Algorithms for Multivariable Polynomial Transformations: From Efficient Synthesis to Quantum Channel Transformations",
+    "year": "2026"
+  },
+  "PowerLawTran19": {
+    "arxiv_id": "1808.05225",
+    "authors": [
+      "Minh C. Tran",
+      "Andrew Y. Guo",
+      "Yuan Su",
+      "James R. Garrison",
+      "Zachary Eldredge",
+      "Michael Foss-Feig",
+      "Andrew M. Childs",
+      "Alexey V. Gorshkov"
+    ],
+    "cited_by": [
+      "InterfTrott19",
+      "TrotterError19"
+    ],
+    "claims": 24,
+    "doi": "10.1103/physrevx.9.031006",
+    "file": "metadata/papers/PowerLawTran19.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "Locality and digital quantum simulation of power-law interactions",
+    "year": "2018"
   },
   "ProdForm25": {
     "arxiv_id": "2507.10501",
@@ -38,5 +1718,1114 @@
     "theorems": 12,
     "title": "A Rigorous Introduction to Hamiltonian Simulation via High-Order Product Formulas",
     "year": "2025"
+  },
+  "ProdFormula24": {
+    "arxiv_id": "2403.08729",
+    "authors": [
+      "Jan Lukas Bosse",
+      "Andrew M. Childs",
+      "Charles Derby",
+      "Filippo Maria Gambetta",
+      "Ashley Montanaro",
+      "Raul A. Santos"
+    ],
+    "cited_by": [
+      "CfqMagnus24",
+      "HighMagnus25",
+      "LocalMagnus24",
+      "RandDepth24",
+      "UnifiedTDS24"
+    ],
+    "claims": 36,
+    "file": "metadata/papers/ProdFormula24.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.ProdFormula24.MainResults.ClosedResults",
+      "QatlibQuantumSimulation.Papers.ProdFormula24.MainResults.WeakCouplingDerivatives",
+      "QatlibQuantumSimulation.Papers.ProdFormula24.ThriftLayers"
+    ],
+    "supplemental_results": 0,
+    "theorems": 11,
+    "title": "Efficient and practical Hamiltonian simulation from time-dependent product formulas",
+    "year": "2024"
+  },
+  "ProjectorQAOA26": {
+    "arxiv_id": "2609.28888",
+    "authors": [
+      "Kangyun Zhou",
+      "Dong An",
+      "Jin-Peng Liu"
+    ],
+    "cited_by": [],
+    "claims": 61,
+    "file": "metadata/papers/ProjectorQAOA26.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.ProjectorQAOA26.FeasibleGap.AffineGap",
+      "QatlibQuantumSimulation.Papers.ProjectorQAOA26.FeasibleGap.CrossingSpectrum",
+      "QatlibQuantumSimulation.Papers.ProjectorQAOA26.FeasibleGap.CrossingUpper",
+      "QatlibQuantumSimulation.Papers.ProjectorQAOA26.FeasibleGap.EC3MinimumGap",
+      "QatlibQuantumSimulation.Papers.ProjectorQAOA26.FeasibleGap.EC3ModelBridge",
+      "QatlibQuantumSimulation.Papers.ProjectorQAOA26.FeasibleGap.GlobalLower",
+      "QatlibQuantumSimulation.Papers.ProjectorQAOA26.FeasibleGap.RankOneSeparation",
+      "QatlibQuantumSimulation.Papers.ProjectorQAOA26.FeasibleGap.RayleighBounds",
+      "QatlibQuantumSimulation.Papers.ProjectorQAOA26.FeasibleGap.ReferenceTransfer",
+      "QatlibQuantumSimulation.Papers.ProjectorQAOA26.FeasibleGap.RootSeparation",
+      "QatlibQuantumSimulation.Papers.ProjectorQAOA26.FeasibleGap.UniformDefs",
+      "QatlibQuantumSimulation.Papers.ProjectorQAOA26.FeasibleGap.UniformMixerSpectrum",
+      "QatlibQuantumSimulation.Papers.ProjectorQAOA26.FeasibleGap.UniformResidual",
+      "QatlibQuantumSimulation.Papers.ProjectorQAOA26.FeasibleGap.UniformSecular",
+      "QatlibQuantumSimulation.Papers.ProjectorQAOA26.LogicalRU.PreparationLedger",
+      "QatlibQuantumSimulation.Papers.ProjectorQAOA26.StageStability.ActualStages",
+      "QatlibQuantumSimulation.Papers.ProjectorQAOA26.StageStability.ActualWord",
+      "QatlibQuantumSimulation.Papers.ProjectorQAOA26.StageStability.CoherentReplay",
+      "QatlibQuantumSimulation.Papers.ProjectorQAOA26.StageStability.EC3FeasibleGap",
+      "QatlibQuantumSimulation.Papers.ProjectorQAOA26.StageStability.MixerWordError",
+      "QatlibQuantumSimulation.Papers.ProjectorQAOA26.StageStability.OpNormBridge",
+      "QatlibQuantumSimulation.Papers.ProjectorQAOA26.StageStability.PhaseDist",
+      "QatlibQuantumSimulation.Papers.ProjectorQAOA26.StageStability.ProjectorDistance",
+      "QatlibQuantumSimulation.Papers.ProjectorQAOA26.StageStability.RankOneOpNorm",
+      "QatlibQuantumSimulation.Papers.ProjectorQAOA26.StageStability.RayTransport"
+    ],
+    "supplemental_results": 52,
+    "theorems": 188,
+    "title": "Learned-projector QAOA for hierarchical optimization",
+    "year": "2026"
+  },
+  "QAOAWeighted24": {
+    "arxiv_id": "2305.15201",
+    "authors": [
+      "Shree Hari Sureshbabu",
+      "Dylan Herman",
+      "Ruslan Shaydulin",
+      "Joao Basso",
+      "Shouvanik Chakrabarti",
+      "Yue Sun",
+      "Marco Pistoia"
+    ],
+    "cited_by": [],
+    "claims": 25,
+    "doi": "10.22331/q-2024-01-18-1231",
+    "file": "metadata/papers/QAOAWeighted24.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.QAOAWeighted24.MainResults.Counterexample",
+      "QatlibQuantumSimulation.Papers.QAOAWeighted24.MainResults.EdgeDeriv",
+      "QatlibQuantumSimulation.Papers.QAOAWeighted24.MainResults.VertexBound"
+    ],
+    "supplemental_results": 4,
+    "theorems": 11,
+    "title": "Parameter Setting in Quantum Approximate Optimization of Weighted Problems",
+    "year": "2024"
+  },
+  "QCatalysis20": {
+    "arxiv_id": "2007.14460",
+    "authors": [
+      "Vera von Burg",
+      "Guang Hao Low",
+      "Thomas Häner",
+      "Damian S. Steiger",
+      "Markus Reiher",
+      "Martin Roetteler",
+      "Matthias Troyer"
+    ],
+    "cited_by": [
+      "LinNonunitary25",
+      "RealSpace22",
+      "TensorHyper20"
+    ],
+    "claims": 40,
+    "doi": "10.1103/physrevresearch.3.033055",
+    "file": "metadata/papers/QCatalysis20.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.QCatalysis20.Approximation.SingleEigenvalueTruncation",
+      "QatlibQuantumSimulation.Papers.QCatalysis20.MainResults.ApproxBlockEncoding",
+      "QatlibQuantumSimulation.Papers.QCatalysis20.MainResults.CoefficientProducts",
+      "QatlibQuantumSimulation.Papers.QCatalysis20.MainResults.Definitions",
+      "QatlibQuantumSimulation.Papers.QCatalysis20.MainResults.FiniteMajoranaWord",
+      "QatlibQuantumSimulation.Papers.QCatalysis20.MainResults.FlattenedOracle",
+      "QatlibQuantumSimulation.Papers.QCatalysis20.MainResults.MajoranaRotation",
+      "QatlibQuantumSimulation.Papers.QCatalysis20.MainResults.MultiplexedLookup",
+      "QatlibQuantumSimulation.Papers.QCatalysis20.MainResults.PhysicalMajorana",
+      "QatlibQuantumSimulation.Papers.QCatalysis20.MainResults.PrepSelect",
+      "QatlibQuantumSimulation.Papers.QCatalysis20.MainResults.RoundedProbabilities",
+      "QatlibQuantumSimulation.Papers.QCatalysis20.QromResources"
+    ],
+    "supplemental_results": 3,
+    "theorems": 79,
+    "title": "Quantum computing enhanced computational catalysis",
+    "year": "2020"
+  },
+  "QChemSim10": {
+    "arxiv_id": "1007.2648",
+    "authors": [
+      "Ivan Kassal",
+      "James D. Whitfield",
+      "Alejandro Perdomo-Ortiz",
+      "Man-Hong Yung",
+      "Alán Aspuru-Guzik"
+    ],
+    "cited_by": [
+      "QDynamics10"
+    ],
+    "claims": 1,
+    "doi": "10.1146/annurev-physchem-032210-103512",
+    "file": "metadata/papers/QChemSim10.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.QChemSim10.MainResults.HoppingPair"
+    ],
+    "supplemental_results": 2,
+    "theorems": 7,
+    "title": "Simulating chemistry using quantum computers",
+    "year": "2010"
+  },
+  "QChemistry14": {
+    "arxiv_id": "1407.7863",
+    "authors": [
+      "Jarrod R. McClean",
+      "Ryan Babbush",
+      "Peter J. Love",
+      "Alán Aspuru-Guzik"
+    ],
+    "cited_by": [
+      "RealSpace22",
+      "TensorHyper20",
+      "TrotterSuzuki14"
+    ],
+    "claims": 39,
+    "doi": "10.1021/jz501649m",
+    "file": "metadata/papers/QChemistry14.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.QChemistry14.NativeTrunc.Fock",
+      "QatlibQuantumSimulation.Papers.QChemistry14.NativeTrunc.Source",
+      "QatlibQuantumSimulation.Papers.QChemistry14.OracleBias.TwoLevelSystem",
+      "QatlibQuantumSimulation.Papers.QChemistry14.OracleBias.VanVleckTensor",
+      "QatlibQuantumSimulation.Papers.QChemistry14.ScalarModels.AdiabaticGap",
+      "QatlibQuantumSimulation.Papers.QChemistry14.ScalarModels.AdiabaticResources",
+      "QatlibQuantumSimulation.Papers.QChemistry14.ScalarModels.AveragingCost",
+      "QatlibQuantumSimulation.Papers.QChemistry14.ScalarModels.Definitions",
+      "QatlibQuantumSimulation.Papers.QChemistry14.ScalarModels.MainResult",
+      "QatlibQuantumSimulation.Papers.QChemistry14.ScalarModels.SparseLocality.NuclearBound",
+      "QatlibQuantumSimulation.Papers.QChemistry14.ScalarModels.SparseLocality.OverlapCutoff",
+      "QatlibQuantumSimulation.Papers.QChemistry14.ScalarModels.TrotterCost",
+      "QatlibQuantumSimulation.Papers.QChemistry14.ScalarModels.Truncation",
+      "QatlibQuantumSimulation.Papers.QChemistry14.ScalarModels.VanVleck.Basic",
+      "QatlibQuantumSimulation.Papers.QChemistry14.ScalarModels.VanVleck.BiasCost",
+      "QatlibQuantumSimulation.Papers.QChemistry14.SpatialModel.SphericalGaussian"
+    ],
+    "supplemental_results": 3,
+    "theorems": 79,
+    "title": "Exploiting locality in quantum computation for quantum chemistry",
+    "year": "2014"
+  },
+  "QDynamics10": {
+    "arxiv_id": "1011.3489",
+    "authors": [
+      "Nathan Wiebe",
+      "Dominic W. Berry",
+      "Peter Høyer",
+      "Barry C. Sanders"
+    ],
+    "cited_by": [
+      "BlockEncMatPw18",
+      "RandMPF21",
+      "StochUnitar24",
+      "UnifiedTDS24"
+    ],
+    "claims": 19,
+    "doi": "10.1088/1751-8113/44/44/445308",
+    "file": "metadata/papers/QDynamics10.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.QDynamics10.MainResults.AdaptiveMain.SourceAdaptiveMain",
+      "QatlibQuantumSimulation.Papers.QDynamics10.MainResults.ConstantStep.SourceConstantStep",
+      "QatlibQuantumSimulation.Papers.QDynamics10.MainResults.ConstantStepTotal.SourceConstantStepTotal",
+      "QatlibQuantumSimulation.Papers.QDynamics10.MainResults.LinearSchedule",
+      "QatlibQuantumSimulation.Papers.QDynamics10.MainResults.LocalIntegratorError.SourceLocalIntegratorError",
+      "QatlibQuantumSimulation.Papers.QDynamics10.MainResults.OdeCompare",
+      "QatlibQuantumSimulation.Papers.QDynamics10.MainResults.OneSparseCost.SourceOneSparseCost",
+      "QatlibQuantumSimulation.Papers.QDynamics10.MainResults.OneSparseEncoding.SourceOneSparseEncoding",
+      "QatlibQuantumSimulation.Papers.QDynamics10.MainResults.PiecewiseSingular.SourcePiecewiseSingular",
+      "QatlibQuantumSimulation.Papers.QDynamics10.MainResults.RoundoffPrecision.SourceRoundoffPrecision",
+      "QatlibQuantumSimulation.Papers.QDynamics10.MainResults.SmoothModel",
+      "QatlibQuantumSimulation.Papers.QDynamics10.MainResults.SourceModel",
+      "QatlibQuantumSimulation.Papers.QDynamics10.MainResults.StepAlgebra"
+    ],
+    "supplemental_results": 1,
+    "theorems": 62,
+    "title": "Simulating Quantum Dynamics On A Quantum Computer",
+    "year": "2010"
+  },
+  "QHop21": {
+    "arxiv_id": "2111.03103",
+    "authors": [
+      "Dong An",
+      "Di Fang",
+      "Lin Lin"
+    ],
+    "cited_by": [
+      "CfqMagnus24",
+      "GridMagnus25",
+      "HighMagnus25",
+      "LocalMagnus24",
+      "NonAutonSim23",
+      "RealSpace22"
+    ],
+    "claims": 11,
+    "doi": "10.22331/q-2022-04-15-690",
+    "file": "metadata/papers/QHop21.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.QHop21.SegmentError.ProductError"
+    ],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Time-dependent Hamiltonian Simulation of Highly Oscillatory Dynamics and Superconvergence for Schrödinger Equation",
+    "year": "2021"
+  },
+  "QSPAnalysis26": {
+    "arxiv_id": "2510.00443",
+    "authors": [
+      "Lin Lin"
+    ],
+    "cited_by": [],
+    "claims": 12,
+    "file": "metadata/papers/QSPAnalysis26.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.QSPAnalysis26.MainResults.SourceQSPExistence"
+    ],
+    "supplemental_results": 0,
+    "theorems": 12,
+    "title": "Mathematical and numerical analysis of quantum signal processing",
+    "year": "2026"
+  },
+  "QSPHaah19": {
+    "arxiv_id": "1806.10236",
+    "authors": [
+      "Jeongwan Haah"
+    ],
+    "cited_by": [
+      "EigenFilter19",
+      "GrandUnif21",
+      "HybridPic21",
+      "PowerLawTran19"
+    ],
+    "claims": 20,
+    "doi": "10.22331/q-2019-10-07-190",
+    "file": "metadata/papers/QSPHaah19.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.QSPHaah19.Preprocessing.GeneratedPacket",
+      "QatlibQuantumSimulation.Papers.QSPHaah19.Preprocessing.WordStability",
+      "QatlibQuantumSimulation.Papers.QSPHaah19.Theory.GeneratedWord",
+      "QatlibQuantumSimulation.Papers.QSPHaah19.Theory.PhaseConvention",
+      "QatlibQuantumSimulation.Papers.QSPHaah19.Theory.ResidualPhase"
+    ],
+    "supplemental_results": 0,
+    "theorems": 12,
+    "title": "Product Decomposition of Periodic Functions in Quantum Signal Processing",
+    "year": "2019"
+  },
+  "QSPIto26": {
+    "arxiv_id": "2410.02332",
+    "authors": [
+      "Yuki Ito",
+      "Hitomi Mori",
+      "Kazuki Sakamoto",
+      "Keisuke Fujii"
+    ],
+    "cited_by": [],
+    "claims": 11,
+    "file": "metadata/papers/QSPIto26.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.QSPIto26.MainResults.Core.MQSPCore",
+      "QatlibQuantumSimulation.Papers.QSPIto26.MainResults.Counterexample.Ref22Counterexample",
+      "QatlibQuantumSimulation.Papers.QSPIto26.MainResults.Lemma2.MQSPAngleIntegrality",
+      "QatlibQuantumSimulation.Papers.QSPIto26.MainResults.Lemma3.MQSPInversion",
+      "QatlibQuantumSimulation.Papers.QSPIto26.MainResults.Lemma4.MQSPDegreeEquality",
+      "QatlibQuantumSimulation.Papers.QSPIto26.MainResults.Lemma5.MQSPNonzero",
+      "QatlibQuantumSimulation.Papers.QSPIto26.MainResults.Lemma6.MQSPParity",
+      "QatlibQuantumSimulation.Papers.QSPIto26.MainResults.Lemma7.MQSPDegreeStep",
+      "QatlibQuantumSimulation.Papers.QSPIto26.MainResults.Lemma8.MQSPPrefixDegree",
+      "QatlibQuantumSimulation.Papers.QSPIto26.MainResults.PolynomialTime.MQSPComplexity",
+      "QatlibQuantumSimulation.Papers.QSPIto26.MainResults.SignalBudget",
+      "QatlibQuantumSimulation.Papers.QSPIto26.MainResults.SignalParity"
+    ],
+    "supplemental_results": 107,
+    "theorems": 125,
+    "title": "Polynomial time constructive decision algorithm for multivariable quantum signal processing",
+    "year": "2026"
+  },
+  "QSPLow26": {
+    "arxiv_id": "2610.01125",
+    "authors": [
+      "Guang Hao Low"
+    ],
+    "cited_by": [],
+    "claims": 127,
+    "file": "metadata/papers/QSPLow26.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.QSPLow26.MainResults.FeedbackRealization"
+    ],
+    "supplemental_results": 0,
+    "theorems": 6,
+    "title": "Multivariate Quantum Signal Processing",
+    "year": "2026"
+  },
+  "QTraject25": {
+    "arxiv_id": "2509.10425",
+    "authors": [
+      "Evan Borras",
+      "Milad Marvian"
+    ],
+    "cited_by": [],
+    "claims": 5,
+    "file": "metadata/papers/QTraject25.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "Quantum algorithms based on quantum trajectories",
+    "year": "2025"
+  },
+  "QuadHamilton24": {
+    "arxiv_id": "2404.07303",
+    "authors": [
+      "Hari Krovi"
+    ],
+    "cited_by": [],
+    "claims": 27,
+    "file": "metadata/papers/QuadHamilton24.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.QuadHamilton24.MainResults.ClosedAlgebra",
+      "QatlibQuantumSimulation.Papers.QuadHamilton24.MainResults.Correction.SourceLemma13",
+      "QatlibQuantumSimulation.Papers.QuadHamilton24.MainResults.ErrorPropagation.SourceLemma10",
+      "QatlibQuantumSimulation.Papers.QuadHamilton24.MainResults.KineticEstimation.SourceCorollary1",
+      "QatlibQuantumSimulation.Papers.QuadHamilton24.MainResults.KineticEstimation.SourceTheorem3",
+      "QatlibQuantumSimulation.Papers.QuadHamilton24.MainResults.KineticEstimation.SourceTheorem6",
+      "QatlibQuantumSimulation.Papers.QuadHamilton24.MainResults.MechanicalDilation",
+      "QatlibQuantumSimulation.Papers.QuadHamilton24.MainResults.NormBound.SourceLemma6",
+      "QatlibQuantumSimulation.Papers.QuadHamilton24.MainResults.NormBound.SourceLemma7",
+      "QatlibQuantumSimulation.Papers.QuadHamilton24.MainResults.OracleConstruction.SourceLemma9",
+      "QatlibQuantumSimulation.Papers.QuadHamilton24.MainResults.OscillatorPropagator",
+      "QatlibQuantumSimulation.Papers.QuadHamilton24.MainResults.QuadHamiltonModel",
+      "QatlibQuantumSimulation.Papers.QuadHamilton24.MainResults.RiccatiMobius.SourceProposition1",
+      "QatlibQuantumSimulation.Papers.QuadHamilton24.MainResults.RiccatiReadout",
+      "QatlibQuantumSimulation.Papers.QuadHamilton24.MainResults.TimeReversal.SourceLemma12"
+    ],
+    "supplemental_results": 3,
+    "theorems": 79,
+    "title": "Quantum algorithms to simulate quadratic classical Hamiltonians and optimal control",
+    "year": "2024"
+  },
+  "RandCompHO23": {
+    "arxiv_id": "2302.14811",
+    "authors": [
+      "Kouhei Nakaji",
+      "Mohsen Bagherimehrab",
+      "Alan Aspuru-Guzik"
+    ],
+    "cited_by": [
+      "FastRandOpen26",
+      "LindbladBM24",
+      "QTraject25",
+      "RandDepth24",
+      "UnifiedTDS24"
+    ],
+    "claims": 12,
+    "doi": "10.1103/prxquantum.5.020330",
+    "file": "metadata/papers/RandCompHO23.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 4,
+    "title": "qSWIFT: High-order randomized compiler for Hamiltonian simulation",
+    "year": "2023"
+  },
+  "RandCompiler19": {
+    "arxiv_id": "1811.08017",
+    "authors": [
+      "Earl Campbell"
+    ],
+    "cited_by": [
+      "DiscreteClock22",
+      "FastRandOpen26",
+      "HybridPic21",
+      "HybridQdrift23",
+      "LindbladBM24",
+      "LocalMagnus24",
+      "LowEnergyPF25",
+      "RandCompHO23",
+      "RandDepth24",
+      "RandLindblad24",
+      "RandMPF21",
+      "RealSpace22",
+      "StochUnitar24",
+      "TrotterError19",
+      "UnboundedSim20",
+      "UnifiedTDS24"
+    ],
+    "claims": 14,
+    "doi": "10.1103/PhysRevLett.123.070503",
+    "file": "metadata/papers/RandCompiler19.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.RandCompiler19.ChannelBudget.TableIScaling",
+      "QatlibQuantumSimulation.Papers.RandCompiler19.ControlledDrift",
+      "QatlibQuantumSimulation.Papers.RandCompiler19.ControlledDrift.PrecisionRotation",
+      "QatlibQuantumSimulation.Papers.RandCompiler19.DiamondTools.ObservableTransfer",
+      "QatlibQuantumSimulation.Papers.RandCompiler19.PhaseCosts.QdriftPhaseCost",
+      "QatlibQuantumSimulation.Papers.RandCompiler19.SimCompare.DeterministicCost",
+      "QatlibQuantumSimulation.Papers.RandCompiler19.SimCompare.RandomTrotterPeCost"
+    ],
+    "supplemental_results": 14,
+    "theorems": 98,
+    "title": "A random compiler for fast Hamiltonian simulation",
+    "year": "2019"
+  },
+  "RandDepth24": {
+    "arxiv_id": "2411.04240",
+    "authors": [
+      "James D. Watson"
+    ],
+    "cited_by": [],
+    "claims": 14,
+    "file": "metadata/papers/RandDepth24.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.RandDepth24.MainResults.BinomialAnalytic",
+      "QatlibQuantumSimulation.Papers.RandDepth24.MainResults.BinomialChannel",
+      "QatlibQuantumSimulation.Papers.RandDepth24.MainResults.ChannelGenerator",
+      "QatlibQuantumSimulation.Papers.RandDepth24.MainResults.ConjugationBias",
+      "QatlibQuantumSimulation.Papers.RandDepth24.MainResults.CountedEstimator",
+      "QatlibQuantumSimulation.Papers.RandDepth24.MainResults.DepthOptimization",
+      "QatlibQuantumSimulation.Papers.RandDepth24.MainResults.GeometricError",
+      "QatlibQuantumSimulation.Papers.RandDepth24.MainResults.IntegerNodes",
+      "QatlibQuantumSimulation.Papers.RandDepth24.MainResults.LogCoefficients",
+      "QatlibQuantumSimulation.Papers.RandDepth24.MainResults.MeanChannel",
+      "QatlibQuantumSimulation.Papers.RandDepth24.MainResults.OrderSelection",
+      "QatlibQuantumSimulation.Papers.RandDepth24.MainResults.Richardson",
+      "QatlibQuantumSimulation.Papers.RandDepth24.MainResults.SampledEvolution",
+      "QatlibQuantumSimulation.Papers.RandDepth24.MainResults.ShotBudget"
+    ],
+    "supplemental_results": 18,
+    "theorems": 46,
+    "title": "Randomly Compiled Quantum Simulation with Exponentially Reduced Circuit Depths",
+    "year": "2024"
+  },
+  "RandDiss24": {
+    "arxiv_id": "2412.19453",
+    "authors": [
+      "Jumpei Kato",
+      "Kaito Wada",
+      "Kosuke Ito",
+      "Naoki Yamamoto"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "file": "metadata/papers/RandDiss24.json",
+    "modules": [],
+    "supplemental_results": 1,
+    "theorems": 3,
+    "title": "Exponentially accurate open quantum simulation via randomized dissipation with minimal ancilla",
+    "year": "2024"
+  },
+  "RandLindblad24": {
+    "arxiv_id": "2408.11683",
+    "authors": [
+      "I. J. David",
+      "I. Sinayskiy",
+      "F. Petruccione"
+    ],
+    "cited_by": [
+      "FastRandOpen26",
+      "QTraject25"
+    ],
+    "claims": 20,
+    "doi": "10.22331/q-2026-09-03-2204",
+    "file": "metadata/papers/RandLindblad24.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 7,
+    "title": "Faster Quantum Simulation Of Markovian Open Quantum Systems Via Randomisation",
+    "year": "2024"
+  },
+  "RandMPF21": {
+    "arxiv_id": "2101.07808",
+    "authors": [
+      "Paul K. Faehrmann",
+      "Mark Steudtner",
+      "Richard Kueng",
+      "Maria Kieferova",
+      "Jens Eisert"
+    ],
+    "cited_by": [
+      "DiscreteClock22",
+      "FastRandOpen26",
+      "RandCompHO23",
+      "RandDepth24",
+      "StochUnitar24",
+      "TrotterError19",
+      "UnbiasedTDS22"
+    ],
+    "claims": 14,
+    "doi": "10.22331/q-2022-09-19-806",
+    "file": "metadata/papers/RandMPF21.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.RandMPF21.SelectorReadout"
+    ],
+    "supplemental_results": 0,
+    "theorems": 7,
+    "title": "Randomizing multi-product formulas for Hamiltonian simulation",
+    "year": "2021"
+  },
+  "RapidState24": {
+    "arxiv_id": "2409.11748",
+    "authors": [
+      "Dominic W. Berry",
+      "Yu Tong",
+      "Tanuj Khattar",
+      "Alec White",
+      "Tae In Kim",
+      "Sergio Boixo",
+      "Lin Lin",
+      "Seunghoon Lee",
+      "Garnet Kin-Lic Chan",
+      "Ryan Babbush",
+      "Nicholas C. Rubin"
+    ],
+    "cited_by": [],
+    "claims": 9,
+    "file": "metadata/papers/RapidState24.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.RapidState24.MainResults.PhaseEstimationWindows.SourceKaiserProlate",
+      "QatlibQuantumSimulation.Papers.RapidState24.MainResults.ResourceEstimate.SourceFeMocoCost",
+      "QatlibQuantumSimulation.Papers.RapidState24.MainResults.SamplingFiltering.SourceDirectBinaryCosts",
+      "QatlibQuantumSimulation.Papers.RapidState24.MainResults.SamplingFiltering.SourceExcitedStates",
+      "QatlibQuantumSimulation.Papers.RapidState24.MainResults.UnitarySynthesis.SourceUnitarySynthesis"
+    ],
+    "supplemental_results": 0,
+    "theorems": 48,
+    "title": "Rapid initial state preparation for the quantum simulation of strongly correlated molecules",
+    "year": "2024"
+  },
+  "RealSpace22": {
+    "arxiv_id": "2203.17006",
+    "authors": [
+      "Andrew M. Childs",
+      "Jiaqi Leng",
+      "Tongyang Li",
+      "Jin-Peng Liu",
+      "Chenyi Zhang"
+    ],
+    "cited_by": [
+      "HighMagnus25",
+      "LocalMagnus24"
+    ],
+    "claims": 28,
+    "doi": "10.22331/q-2022-11-17-860",
+    "file": "metadata/papers/RealSpace22.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Quantum simulation of real-space dynamics",
+    "year": "2022"
+  },
+  "ResolventQPE24": {
+    "arxiv_id": "2410.04837",
+    "authors": [
+      "Abhijeet Alase",
+      "Salini Karuvade"
+    ],
+    "cited_by": [],
+    "claims": 22,
+    "file": "metadata/papers/ResolventQPE24.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.ResolventQPE24.MainResults.Background.SourceExpectationEstimation",
+      "QatlibQuantumSimulation.Papers.ResolventQPE24.MainResults.ClosedBounds",
+      "QatlibQuantumSimulation.Papers.ResolventQPE24.MainResults.Prelude",
+      "QatlibQuantumSimulation.Papers.ResolventQPE24.MainResults.Real.SourceRealMain",
+      "QatlibQuantumSimulation.Papers.ResolventQPE24.MainResults.ResolventSystems",
+      "QatlibQuantumSimulation.Papers.ResolventQPE24.MainResults.SpectralTheory.SourceSpectralBounds",
+      "QatlibQuantumSimulation.Papers.ResolventQPE24.MainResults.Unimodular.SourceUnimodularMain"
+    ],
+    "supplemental_results": 3,
+    "theorems": 17,
+    "title": "Resolvent-based quantum phase estimation: Towards estimation of parametrized eigenvalues",
+    "year": "2024"
+  },
+  "SampleLind24": {
+    "arxiv_id": "2412.02134",
+    "authors": [
+      "Byeongseon Go",
+      "Hyukjoon Kwon",
+      "Siheon Park",
+      "Dhrumil Patel",
+      "Mark M. Wilde"
+    ],
+    "cited_by": [],
+    "claims": 6,
+    "doi": "10.1088/2058-9565/ae075b",
+    "file": "metadata/papers/SampleLind24.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 8,
+    "title": "Sample-based Hamiltonian and Lindbladian simulation: Non-asymptotic analysis of sample complexity",
+    "year": "2024"
+  },
+  "ShallowLind26": {
+    "arxiv_id": "2610.05362",
+    "authors": [
+      "Zheyu Shen",
+      "Yusen Wu",
+      "Xiao Yuan",
+      "Yukun Zhang"
+    ],
+    "cited_by": [],
+    "claims": 42,
+    "file": "metadata/papers/ShallowLind26.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.ShallowLind26.ShallowSim.AnnihilatorPolynomial",
+      "QatlibQuantumSimulation.Papers.ShallowLind26.ShallowSim.BathSwap",
+      "QatlibQuantumSimulation.Papers.ShallowLind26.ShallowSim.BooleanEval",
+      "QatlibQuantumSimulation.Papers.ShallowLind26.ShallowSim.Cancellation",
+      "QatlibQuantumSimulation.Papers.ShallowLind26.ShallowSim.ChannelTransfer",
+      "QatlibQuantumSimulation.Papers.ShallowLind26.ShallowSim.CompressedCoefficient",
+      "QatlibQuantumSimulation.Papers.ShallowLind26.ShallowSim.ControlledError",
+      "QatlibQuantumSimulation.Papers.ShallowLind26.ShallowSim.FiniteReuse",
+      "QatlibQuantumSimulation.Papers.ShallowLind26.ShallowSim.IntermediateTelescoping",
+      "QatlibQuantumSimulation.Papers.ShallowLind26.ShallowSim.IntervalProduct",
+      "QatlibQuantumSimulation.Papers.ShallowLind26.ShallowSim.MergeRotation",
+      "QatlibQuantumSimulation.Papers.ShallowLind26.ShallowSim.MultiplicityAccounting",
+      "QatlibQuantumSimulation.Papers.ShallowLind26.ShallowSim.ResidualBound",
+      "QatlibQuantumSimulation.Papers.ShallowLind26.ShallowSim.SequentialComposition",
+      "QatlibQuantumSimulation.Papers.ShallowLind26.ShallowSim.SmallAction"
+    ],
+    "supplemental_results": 0,
+    "theorems": 47,
+    "title": "Shallow Quantum Circuits for Geometrically Local Lindblad Dynamics",
+    "year": "2026"
+  },
+  "SignalJing26": {
+    "arxiv_id": "2610.03393",
+    "authors": [
+      "Mingrui Jing",
+      "Xin Wang",
+      "Zhan Yu",
+      "Lei Zhang"
+    ],
+    "cited_by": [],
+    "claims": 19,
+    "file": "metadata/papers/SignalJing26.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.SignalJing26.MultivarQSP.QuerySpectrum",
+      "QatlibQuantumSimulation.Papers.SignalJing26.MultivarQSP.Sources.TrigPolynomial"
+    ],
+    "supplemental_results": 9,
+    "theorems": 12,
+    "title": "Multivariate quantum signal processing with optimal query complexity",
+    "year": "2026"
+  },
+  "SlowHamSim26": {
+    "arxiv_id": "2608.17653",
+    "authors": [
+      "Chenhao Zhao",
+      "Yinan Li",
+      "Dong An"
+    ],
+    "cited_by": [],
+    "claims": 33,
+    "file": "metadata/papers/SlowHamSim26.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.SlowHamSim26.Amplification.Definitions",
+      "QatlibQuantumSimulation.Papers.SlowHamSim26.Amplification.FullOutputError",
+      "QatlibQuantumSimulation.Papers.SlowHamSim26.Amplification.HermitianPbc",
+      "QatlibQuantumSimulation.Papers.SlowHamSim26.FourierTrunc.Definitions",
+      "QatlibQuantumSimulation.Papers.SlowHamSim26.FourierTrunc.FloquetIndices",
+      "QatlibQuantumSimulation.Papers.SlowHamSim26.FourierTrunc.SourceBudget",
+      "QatlibQuantumSimulation.Papers.SlowHamSim26.FourierTrunc.SourceGammaSum",
+      "QatlibQuantumSimulation.Papers.SlowHamSim26.FourierTrunc.SourceThreshold",
+      "QatlibQuantumSimulation.Papers.SlowHamSim26.GevreyTools.Definitions",
+      "QatlibQuantumSimulation.Papers.SlowHamSim26.GevreyTools.SourceFactorialBound",
+      "QatlibQuantumSimulation.Papers.SlowHamSim26.MainComplexity.Definitions",
+      "QatlibQuantumSimulation.Papers.SlowHamSim26.PrepSelect.Definitions"
+    ],
+    "supplemental_results": 2,
+    "theorems": 28,
+    "title": "Quantum simulation of slow analytic time-dependent Hamiltonians",
+    "year": "2026"
+  },
+  "SlowMixing24": {
+    "arxiv_id": "2411.04300",
+    "authors": [
+      "David Gamarnik",
+      "Bobak T. Kiani",
+      "Alexander Zlokapa"
+    ],
+    "cited_by": [],
+    "claims": 32,
+    "file": "metadata/papers/SlowMixing24.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.SlowMixing24.MainResults.ClosedCore",
+      "QatlibQuantumSimulation.Papers.SlowMixing24.MainResults.DiscreteBottleneck",
+      "QatlibQuantumSimulation.Papers.SlowMixing24.MainResults.FaultLine.Definitions",
+      "QatlibQuantumSimulation.Papers.SlowMixing24.MainResults.SourceModel"
+    ],
+    "supplemental_results": 31,
+    "theorems": 40,
+    "title": "Slow Mixing of Quantum Gibbs Samplers",
+    "year": "2024"
+  },
+  "SpectralAmp17": {
+    "arxiv_id": "1707.05391",
+    "authors": [
+      "Guang Hao Low",
+      "Isaac L. Chuang"
+    ],
+    "cited_by": [
+      "BlockEncMatPw18",
+      "GrandUnif21",
+      "LinDynamics23",
+      "LinNonunitary25",
+      "LowEnergyPF25",
+      "Oscillatory23",
+      "QSPHaah19"
+    ],
+    "claims": 34,
+    "file": "metadata/papers/SpectralAmp17.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.SpectralAmp17.MainResults.Analytic",
+      "QatlibQuantumSimulation.Papers.SpectralAmp17.MainResults.Chebyshev",
+      "QatlibQuantumSimulation.Papers.SpectralAmp17.MainResults.CountedSpectralAmplification",
+      "QatlibQuantumSimulation.Papers.SpectralAmp17.MainResults.FlexibleQSP.LinearCombinationEncoding",
+      "QatlibQuantumSimulation.Papers.SpectralAmp17.MainResults.Formulas",
+      "QatlibQuantumSimulation.Papers.SpectralAmp17.MainResults.PhaseGap",
+      "QatlibQuantumSimulation.Papers.SpectralAmp17.MainResults.QueryGap",
+      "QatlibQuantumSimulation.Papers.SpectralAmp17.MainResults.RectBudget",
+      "QatlibQuantumSimulation.Papers.SpectralAmp17.MainResults.RectEndpoint",
+      "QatlibQuantumSimulation.Papers.SpectralAmp17.MainResults.SourceModel.PaperModel",
+      "QatlibQuantumSimulation.Papers.SpectralAmp17.MainResults.SourceModel.PolynomialToolkit",
+      "QatlibQuantumSimulation.Papers.SpectralAmp17.MainResults.SpectralMultiplication.SourceSpectralAmplification",
+      "QatlibQuantumSimulation.Papers.SpectralAmp17.MainResults.StandardFormUniversality.SpectralMultiplicationTheorem"
+    ],
+    "supplemental_results": 30,
+    "theorems": 60,
+    "title": "Hamiltonian Simulation by Uniform Spectral Amplification",
+    "year": "2017"
+  },
+  "StarDecompSim10": {
+    "arxiv_id": "1003.3683",
+    "authors": [
+      "Andrew M. Childs",
+      "Robin Kothari"
+    ],
+    "cited_by": [
+      "BlackBoxHam09",
+      "QDynamics10"
+    ],
+    "claims": 9,
+    "doi": "10.1007/978-3-642-18073-6_8",
+    "file": "metadata/papers/StarDecompSim10.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.StarDecompSim10.ForestColors.ColorRefine",
+      "QatlibQuantumSimulation.Papers.StarDecompSim10.ForestColors.WidthRounds",
+      "QatlibQuantumSimulation.Papers.StarDecompSim10.ForestColors.WidthSupport",
+      "QatlibQuantumSimulation.Papers.StarDecompSim10.MainResults.ForestDecomposition.SourceForestDecomposition",
+      "QatlibQuantumSimulation.Papers.StarDecompSim10.MainResults.GalaxySimulation.SourceGalaxySimulation",
+      "QatlibQuantumSimulation.Papers.StarDecompSim10.MainResults.MaskSum",
+      "QatlibQuantumSimulation.Papers.StarDecompSim10.MainResults.StarDecomposition.SourceStarDecomposition",
+      "QatlibQuantumSimulation.Papers.StarDecompSim10.MainResults.StarSupport",
+      "QatlibQuantumSimulation.Papers.StarDecompSim10.MainResults.VertexColoring.SourceVertexColoring"
+    ],
+    "supplemental_results": 2,
+    "theorems": 96,
+    "title": "Simulating sparse Hamiltonians with star decompositions",
+    "year": "2010"
+  },
+  "StochUnitar24": {
+    "arxiv_id": "2407.21095",
+    "authors": [
+      "Joseph Peetz",
+      "Scott E. Smart",
+      "Prineha Narang"
+    ],
+    "cited_by": [],
+    "claims": 11,
+    "doi": "10.1038/s41534-025-01168-w",
+    "file": "metadata/papers/StochUnitar24.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "Quantum Simulation via Stochastic Combination of Unitaries",
+    "year": "2024"
+  },
+  "TensorHyper20": {
+    "arxiv_id": "2011.03494",
+    "authors": [
+      "Joonho Lee",
+      "Dominic W. Berry",
+      "Craig Gidney",
+      "William J. Huggins",
+      "Jarrod R. McClean",
+      "Nathan Wiebe",
+      "Ryan Babbush"
+    ],
+    "cited_by": [
+      "DiscreteClock22",
+      "RandCompHO23",
+      "RealSpace22"
+    ],
+    "claims": 36,
+    "doi": "10.1103/prxquantum.2.030305",
+    "file": "metadata/papers/TensorHyper20.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.TensorHyper20.MainResults.Definitions",
+      "QatlibQuantumSimulation.Papers.TensorHyper20.MainResults.DiagonalCoulomb",
+      "QatlibQuantumSimulation.Papers.TensorHyper20.MainResults.FeMoCoResources",
+      "QatlibQuantumSimulation.Papers.TensorHyper20.MainResults.LambdaTHC",
+      "QatlibQuantumSimulation.Papers.TensorHyper20.MainResults.LogicalQubits",
+      "QatlibQuantumSimulation.Papers.TensorHyper20.MainResults.QdriftScaling",
+      "QatlibQuantumSimulation.Papers.TensorHyper20.MainResults.QubitizationCost",
+      "QatlibQuantumSimulation.Papers.TensorHyper20.MainResults.SurfaceCodeEstimate",
+      "QatlibQuantumSimulation.Papers.TensorHyper20.MainResults.ToffoliBlockEncoding",
+      "QatlibQuantumSimulation.Papers.TensorHyper20.PhysicalTHC.PhysicalModes",
+      "QatlibQuantumSimulation.Papers.TensorHyper20.PhysicalTHC.PhysicalSelect",
+      "QatlibQuantumSimulation.Papers.TensorHyper20.ThcFactors.OrbitalNormalization"
+    ],
+    "supplemental_results": 20,
+    "theorems": 57,
+    "title": "Even more efficient quantum computations of chemistry through tensor hypercontraction",
+    "year": "2021"
+  },
+  "ThermalDrift26": {
+    "arxiv_id": "2602.05912",
+    "authors": [
+      "Jiyu Jiang",
+      "Mingrui Jing",
+      "Jizhe Lai",
+      "Xin Wang",
+      "Lei Zhang"
+    ],
+    "cited_by": [],
+    "claims": 9,
+    "file": "metadata/papers/ThermalDrift26.json",
+    "modules": [
+      "Qatlib.Papers.ThermalDrift26.ThermalSampling.Intake.IdealThermalInstrument",
+      "Qatlib.Papers.ThermalDrift26.ThermalSampling.Intake.ThermalSourceExponential",
+      "QatlibQuantumSimulation.Papers.ThermalDrift26.ThermalSampling.ClaimC006GibbsNormalizationStability",
+      "QatlibQuantumSimulation.Papers.ThermalDrift26.ThermalSampling.ClaimC007LikelihoodRatio",
+      "QatlibQuantumSimulation.Papers.ThermalDrift26.ThermalSampling.Intake.DirectThermalHistory",
+      "QatlibQuantumSimulation.Papers.ThermalDrift26.ThermalSampling.Intake.DirectThermalPreparationError",
+      "QatlibQuantumSimulation.Papers.ThermalDrift26.ThermalSampling.Intake.DirectThermalSourceCircuit",
+      "QatlibQuantumSimulation.Papers.ThermalDrift26.ThermalSampling.Intake.FiniteThermalAmplification",
+      "QatlibQuantumSimulation.Papers.ThermalDrift26.ThermalSampling.Intake.FiniteThermalLCU",
+      "QatlibQuantumSimulation.Papers.ThermalDrift26.ThermalSampling.Intake.FiniteThermalOAA",
+      "QatlibQuantumSimulation.Papers.ThermalDrift26.ThermalSampling.Intake.FiniteThermalRotationWord",
+      "QatlibQuantumSimulation.Papers.ThermalDrift26.ThermalSampling.Intake.ThermalSourceMoments",
+      "QatlibQuantumSimulation.Papers.ThermalDrift26.ThermalSampling.Intake.ThermalSourcePrefixes",
+      "QatlibQuantumSimulation.Papers.ThermalDrift26.ThermalSampling.Model"
+    ],
+    "supplemental_results": 145,
+    "theorems": 205,
+    "title": "Thermal-Drift Sampling: Generating Thermal Ensembles for Learning Many-Body Systems",
+    "year": "2026"
+  },
+  "TimeDepHam26": {
+    "arxiv_id": "2608.06094",
+    "authors": [
+      "Boyang Chen",
+      "Minbo Gao",
+      "Xinzhao Wang",
+      "Shuo Zhou"
+    ],
+    "cited_by": [
+      "SlowHamSim26"
+    ],
+    "claims": 13,
+    "file": "metadata/papers/TimeDepHam26.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 8,
+    "title": "Time-Dependent Hamiltonian Simulation with Optimal Query Complexity",
+    "year": "2026"
+  },
+  "TranscorrChem20": {
+    "arxiv_id": "2006.11181",
+    "authors": [
+      "Sam McArdle",
+      "David P. Tew"
+    ],
+    "cited_by": [],
+    "claims": 15,
+    "file": "metadata/papers/TranscorrChem20.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.TranscorrChem20.MainResults.Continuum",
+      "QatlibQuantumSimulation.Papers.TranscorrChem20.MainResults.Encoding.EncodingReadout",
+      "QatlibQuantumSimulation.Papers.TranscorrChem20.MainResults.Encoding.RotationConvention",
+      "QatlibQuantumSimulation.Papers.TranscorrChem20.MainResults.Hubbard.Gutzwiller",
+      "QatlibQuantumSimulation.Papers.TranscorrChem20.MainResults.Hubbard.HubbardSpectrum",
+      "QatlibQuantumSimulation.Papers.TranscorrChem20.MainResults.ImaginaryTime.GroundSpace",
+      "QatlibQuantumSimulation.Papers.TranscorrChem20.MainResults.ImaginaryTime.MatrixEvolution",
+      "QatlibQuantumSimulation.Papers.TranscorrChem20.MainResults.ImaginaryTime.NormalizedEvolution",
+      "QatlibQuantumSimulation.Papers.TranscorrChem20.MainResults.ImaginaryTime.PhysicalTrajectory",
+      "QatlibQuantumSimulation.Papers.TranscorrChem20.MainResults.McLachlan.Basic",
+      "QatlibQuantumSimulation.Papers.TranscorrChem20.MainResults.McLachlan.EulerAccuracy",
+      "QatlibQuantumSimulation.Papers.TranscorrChem20.MainResults.TCSimilarity.Basic",
+      "QatlibQuantumSimulation.Papers.TranscorrChem20.MainResults.TCSimilarity.MetricObservables",
+      "QatlibQuantumSimulation.Papers.TranscorrChem20.MainResults.TCSimilarity.ProjectionOrder"
+    ],
+    "supplemental_results": 5,
+    "theorems": 122,
+    "title": "Improving the accuracy of quantum computational chemistry using the transcorrelated method",
+    "year": "2020"
+  },
+  "TrotterError19": {
+    "arxiv_id": "1912.08854",
+    "authors": [
+      "Andrew M. Childs",
+      "Yuan Su",
+      "Minh C. Tran",
+      "Nathan Wiebe",
+      "Shuchen Zhu"
+    ],
+    "cited_by": [
+      "CollideMark20",
+      "EntangleSim24",
+      "FastRandOpen26",
+      "HybridPic21",
+      "HybridQdrift23",
+      "LindbladBM24",
+      "LocalMagnus24",
+      "LowEnergyPF25",
+      "MPFZhuk23",
+      "QCatalysis20",
+      "RandCompHO23",
+      "RandDepth24",
+      "RandLindblad24",
+      "RandMPF21",
+      "RealSpace22",
+      "StochUnitar24",
+      "UnboundedSim20",
+      "UnifiedTDS24"
+    ],
+    "claims": 41,
+    "file": "metadata/papers/TrotterError19.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.TrotterError19.GroupedError.TrotterCommutatorScalingSteps",
+      "QatlibQuantumSimulation.Papers.TrotterError19.GroupedError.TrotterCommutatorScalingStepsAthe",
+      "QatlibQuantumSimulation.Papers.TrotterError19.GroupedError.TrotterCommutatorScalingStepsStat",
+      "QatlibQuantumSimulation.Papers.TrotterError19.GroupedError.TrotterCommutatorStepsContracts",
+      "QatlibQuantumSimulation.Papers.TrotterError19.MainResults.Appendices.AppendixB",
+      "QatlibQuantumSimulation.Papers.TrotterError19.MainResults.Appendices.AppendixD",
+      "QatlibQuantumSimulation.Papers.TrotterError19.MainResults.Appendices.AppendixJ",
+      "QatlibQuantumSimulation.Papers.TrotterError19.MainResults.Appendices.BoxLatticeSum",
+      "QatlibQuantumSimulation.Papers.TrotterError19.MainResults.Appendices.MonomialIntegrals",
+      "QatlibQuantumSimulation.Papers.TrotterError19.MainResults.Appendices.SecondQuantizedCommutation",
+      "QatlibQuantumSimulation.Papers.TrotterError19.MainResults.ConnectedCommutators",
+      "QatlibQuantumSimulation.Papers.TrotterError19.MainResults.ContractBounds",
+      "QatlibQuantumSimulation.Papers.TrotterError19.MainResults.ContractChecks",
+      "QatlibQuantumSimulation.Papers.TrotterError19.MainResults.LatticeChecks",
+      "QatlibQuantumSimulation.Papers.TrotterError19.MainResults.NormSumSteps",
+      "QatlibQuantumSimulation.Papers.TrotterError19.MainResults.OrderCalculus",
+      "QatlibQuantumSimulation.Papers.TrotterError19.MainResults.SourceMainResults",
+      "QatlibQuantumSimulation.Papers.TrotterError19.MainResults.SourceModel",
+      "QatlibQuantumSimulation.Papers.TrotterError19.MainResults.TrotterSourceContinuation",
+      "QatlibQuantumSimulation.Papers.TrotterError19.MainResults.TrotterSourceContinuationDefs"
+    ],
+    "supplemental_results": 19,
+    "theorems": 123,
+    "title": "A Theory of Trotter Error",
+    "year": "2019"
+  },
+  "TrotterSuzuki14": {
+    "arxiv_id": "1410.8159",
+    "authors": [
+      "Ryan Babbush",
+      "Jarrod McClean",
+      "Dave Wecker",
+      "Alán Aspuru-Guzik",
+      "Nathan Wiebe"
+    ],
+    "cited_by": [
+      "CommutLCHS26",
+      "PowerLawTran19",
+      "RandDepth24",
+      "RealSpace22",
+      "TensorHyper20",
+      "TrotterError19"
+    ],
+    "claims": 54,
+    "doi": "10.1103/physreva.91.022311",
+    "file": "metadata/papers/TrotterSuzuki14.json",
+    "modules": [
+      "QatlibQuantumSimulation.Papers.TrotterSuzuki14.BchTargets.FourthOrderCommutatorRemainder",
+      "QatlibQuantumSimulation.Papers.TrotterSuzuki14.MainResults.CisdPreparation.Basic",
+      "QatlibQuantumSimulation.Papers.TrotterSuzuki14.MainResults.CisdPreparation.Defs",
+      "QatlibQuantumSimulation.Papers.TrotterSuzuki14.MainResults.HaarExpectation.Basic",
+      "QatlibQuantumSimulation.Papers.TrotterSuzuki14.MainResults.HaarExpectation.Defs",
+      "QatlibQuantumSimulation.Papers.TrotterSuzuki14.MainResults.TrotterErrorOperator.Basic",
+      "QatlibQuantumSimulation.Papers.TrotterSuzuki14.MainResults.TrotterErrorOperator.Defs",
+      "QatlibQuantumSimulation.Papers.TrotterSuzuki14.NativeLeading",
+      "QatlibQuantumSimulation.Papers.TrotterSuzuki14.SymmetricCircuits"
+    ],
+    "supplemental_results": 5,
+    "theorems": 33,
+    "title": "Chemical Basis of Trotter-Suzuki Errors in Quantum Chemistry Simulation",
+    "year": "2014"
+  },
+  "UnbiasedTDS22": {
+    "arxiv_id": "2212.09445",
+    "authors": [
+      "Xiao-Ming Zhang",
+      "Zixuan Huo",
+      "Kecheng Liu",
+      "Ying Li",
+      "Xiao Yuan"
+    ],
+    "cited_by": [],
+    "claims": 11,
+    "file": "metadata/papers/UnbiasedTDS22.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 4,
+    "title": "Unbiased random circuit compiler for time-dependent Hamiltonian simulation",
+    "year": "2022"
+  },
+  "UnboundedSim20": {
+    "arxiv_id": "2012.13105",
+    "authors": [
+      "Dong An",
+      "Di Fang",
+      "Lin Lin"
+    ],
+    "cited_by": [
+      "CfqMagnus24",
+      "CommutLCHS26",
+      "EntangleSim24",
+      "GridMagnus25",
+      "HighMagnus25",
+      "MagnusSup24",
+      "NonAutonSim23",
+      "QHop21",
+      "TrotterError19",
+      "UnbiasedTDS22"
+    ],
+    "claims": 17,
+    "doi": "10.22331/q-2021-05-26-459",
+    "file": "metadata/papers/UnboundedSim20.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 6,
+    "title": "Time-dependent unbounded Hamiltonian simulation with vector norm scaling",
+    "year": "2020"
+  },
+  "UnifiedTDS24": {
+    "arxiv_id": "2411.03180",
+    "authors": [
+      "Yu Cao",
+      "Shi Jin",
+      "Nana Liu"
+    ],
+    "cited_by": [
+      "LowEnergyPF25"
+    ],
+    "claims": 19,
+    "doi": "10.1103/fkh5-b669",
+    "file": "metadata/papers/UnifiedTDS24.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 11,
+    "title": "Unifying framework for quantum simulation algorithms for time-dependent Hamiltonian dynamics",
+    "year": "2024"
   }
 }

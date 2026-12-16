@@ -1,8 +1,9 @@
 {
-  "base_metadata_commit": "d79018954a3f24f43700dc325f3006af189521d8",
-  "candidate_library_commit": "6e0f40c8f9e808d87e09a9aff67a9e7e8f47c590",
+  "base_metadata_commit": "b8fcd45d1c379ee6cd84855ea7e7418a572e09e8",
+  "candidate_library_commit": "ed5d786fd8b90329e938c6dc33dfe8295bcb1ea0",
   "retained_papers": {
     "BanachSuzuki23": "ad90a728f7050eac7991308aaa897872c9e734bf373f35e917c76d3db77a59cd",
     "ProdForm25": "759aef9e3486a62144b167905c3839455d533e32cfcbac4ac00c2c3895ed2980"
-  }
+  },
+  "transfer_sha256": "ae091ac999ecff5424f1af5236af22506f40bd002e99e5c3e981541530491da0"
 }

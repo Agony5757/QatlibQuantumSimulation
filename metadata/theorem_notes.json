@@ -1,0 +1,198 @@
+{
+  "Qatlib.Papers.BlackBoxHam09.MainResults.Defs.BlackBox.OF_mem": {
+    "note": "For every black-box object, its component OF belongs to the set denoted by 𝐔[Register ι L].",
+    "statement_sha256": "3afceca9efff0896059efc5514b5eaa1a4e11e68a6369e3b09ef7421c8440017"
+  },
+  "Qatlib.Papers.BlackBoxHam09.MainResults.Defs.BlackBox.OH_mem": {
+    "note": "For every black-box object, its component OH belongs to the set denoted by 𝐔[Register ι L].",
+    "statement_sha256": "6e51e4073a7c714880917889fd8bb42931ec3b08dcefffee214d89c12e40ea86"
+  },
+  "Qatlib.Papers.BlackBoxHam09.MainResults.Defs.BlackBox.value_encoding": {
+    "note": "For every black-box object, there exist φ and dec such that dec applied to φ(j,k) equals the Hamiltonian matrix entry at (j,k) for all j and k, and OH equals valueOracle φ.",
+    "statement_sha256": "17dd52d547ecd3a923a8ce495830eca34f00ff275809ff4982c214eeb4c36676"
+  },
+  "Qatlib.Papers.BlackBoxHam09.MainResults.Defs.Ham.herm": {
+    "note": "For every finite-index Hamiltonian, its matrix is Hermitian.",
+    "statement_sha256": "28b050ecec7ec0f238d7815898116944e45e96b6ae88a04a5a356f31cc17b980"
+  },
+  "Qatlib.Papers.BlackBoxHam09.MainResults.Model.BlackBox.OF_mem": {
+    "note": "For every model black-box object, its component OF belongs to the set denoted by 𝐔[Register ι L].",
+    "statement_sha256": "e77f15fe583e9d1d2f6c35331b4e57d3b50bb6e4a749340ffbb6e96ac51cdbd6"
+  },
+  "Qatlib.Papers.BlackBoxHam09.MainResults.Model.BlackBox.OH_mem": {
+    "note": "For every model black-box object, its component OH belongs to the set denoted by 𝐔[Register ι L].",
+    "statement_sha256": "f03b13c59f117e2bb93262d505cb6c862af3ba0bf852f4497d654aa110cfc018"
+  },
+  "Qatlib.Papers.BlackBoxHam09.MainResults.Model.Ham.herm": {
+    "note": "For every finite-index model Hamiltonian, its matrix is Hermitian.",
+    "statement_sha256": "f91f5e424c2c7fefba13672f196cbf158f4248aa8ae2b0325e6575d97fa1e147"
+  },
+  "Qatlib.Papers.Cbmd26.Algorithms.CBMD.cosineAAOrder_neZero": {
+    "note": "For all real parameters γ, τ, ε, and η, cosineAAOrder γ τ ε η is nonzero.",
+    "statement_sha256": "24952d33f0d55f38598d0e34eb18d34cdb4fcbb1d12913e17b5491019b12ef0b"
+  },
+  "Qatlib.Papers.CircDepthShen26.ShortTimeBlock.Gate.fixes_off_support": {
+    "note": "A gate fixes every complex vector that vanishes on the gate's support.",
+    "statement_sha256": "7a31707f523f15424f7b38eba326795fdab9d36d867211938730ca5a59b5f7d4"
+  },
+  "Qatlib.Papers.CircDepthShen26.ShortTimeBlock.Gate.unitary": {
+    "note": "The matrix of every gate is unitary.",
+    "statement_sha256": "327722444be48855a0da64470229976bddcaa2e72082e27fe324750d81ce2507"
+  },
+  "Qatlib.Papers.CircDepthShen26.ShortTimeBlock.Layer.pairwiseDisjoint": {
+    "note": "The supports of the gates in every layer are pairwise disjoint in the listed gate order.",
+    "statement_sha256": "cc79f1cf937040279960bdc45aa7230817de40042ff7db8ef7a287f96437eed5"
+  },
+  "Qatlib.Papers.LinNonunitary25.MainResults.CircuitRealization.gates_eq": {
+    "note": "For every CircuitRealization of a costed circuit C, C's two-qubit-gate count equals the number of twoQubit calls in the realization word.",
+    "statement_sha256": "763df2d98c58a651e3a5fa4186fde1ba7aa90e95efd8bdec3d6cd64c3c87cac6"
+  },
+  "Qatlib.Papers.LinNonunitary25.MainResults.CircuitRealization.queries_eq": {
+    "note": "For every CircuitRealization of a costed circuit C, C's query count equals the number of oracle calls in the realization word.",
+    "statement_sha256": "bb97cfc8158847c671fc262c72172a15d9c88df157829b528013ab23285bc337"
+  },
+  "Qatlib.Papers.NonSparseHam09.MainResults.DiscreteTimeWalk.step_unitary": {
+    "note": "The step operator of every DiscreteTimeWalk is a unitary matrix indexed by Fin of its size.",
+    "statement_sha256": "df357b002b09398eeeedafadd3668f3850a7f720db64af1565c96ff4a09a0600"
+  },
+  "Qatlib.Papers.NonSparseHam09.MainResults.QuantumQueryAlgorithm.init_normalized": {
+    "note": "The squared norms of the entries of the initial state of every QuantumQueryAlgorithm sum to one.",
+    "statement_sha256": "245fd9837483d70161482742557d57153b089ecd51d8616429048d26c51738f7"
+  },
+  "Qatlib.Papers.NonSparseHam09.MainResults.QuantumQueryAlgorithm.program_query_unitary": {
+    "note": "For every query step in the program and every oracle-indexed matrix family, each matrix obtained by evaluating that family at an oracle is a unitary matrix on W.",
+    "statement_sha256": "93396692ca6496e843b947ed6328e592aff276a1b305a5579281516ea53f4456"
+  },
+  "Qatlib.Papers.NonSparseHam09.MainResults.QuantumQueryAlgorithm.program_unitary": {
+    "note": "For every program step equal to a unitary step with matrix M, M is a unitary matrix on W.",
+    "statement_sha256": "e02997b3cd718fde961fe681ace5268c950f76f04997ebfca7508ab2eaf0e4db"
+  },
+  "Qatlib.Papers.NonSparseHam09.MainResults.RootedForest.diag_zero": {
+    "note": "Every diagonal entry of the matrix underlying a RootedForest is zero.",
+    "statement_sha256": "7c391ccce2cad556c765bbe20f110548c43be20e8bc4a25a546547ff84933772"
+  },
+  "Qatlib.Papers.NonSparseHam09.MainResults.RootedForest.edge_parent": {
+    "note": "If two distinct vertices have a nonzero matrix entry in either direction, then one is the parent of the other.",
+    "statement_sha256": "5c73cde12b3f43c4c94b4846dee2645dafd36f6cde35694f485c44e8338bd0c2"
+  },
+  "Qatlib.Papers.NonSparseHam09.MainResults.RootedForest.parent_depth": {
+    "note": "For every vertex whose parent differs from itself, the depth of its parent is strictly smaller than its own depth.",
+    "statement_sha256": "0b098bb1634c50439587dbdc6475eee7f6793631e82703559d35baedde053791"
+  },
+  "Qatlib.Papers.NonSparseHam09.MainResults.RootedForest.parent_edge": {
+    "note": "For every vertex whose parent differs from itself, the matrix entry from that vertex to its parent is nonzero.",
+    "statement_sha256": "06330945779219c1c375369a689a75df3438a422686dab45f1a41df200f5e00d"
+  },
+  "Qatlib.Papers.OverlapGapGoh26.GaussianModel.Interpolation.boundedSeedLaw_probability": {
+    "note": "For all real M, natural N, and nonnegative real v, boundedSeedLaw M N v is a probability measure.",
+    "statement_sha256": "89d5fa107b3b1e68e8c52adf579de3d290e7e83c70bbe89da08746d8356a42c5"
+  },
+  "Qatlib.Papers.OverlapGapGoh26.GaussianModel.Interpolation.gaussianTensorLaw_probability": {
+    "note": "For all natural r and N, gaussianTensorLaw r N is a probability measure.",
+    "statement_sha256": "3815334be4a958555b4977324c862cd2396c4ca4ff6aff367e74780188e77696"
+  },
+  "Qatlib.Papers.OverlapGapGoh26.Resources.Faults.faultLaw_finite": {
+    "note": "For every real e, faultLaw e is a finite measure.",
+    "statement_sha256": "fb4d4bbb40a373b6ddc4385124be1db019e43c80daa9bea1e31a78b9f324c737"
+  },
+  "Qatlib.Papers.OverlapGapGoh26.UniformGrid.Localization.jointLaw_probability": {
+    "note": "For all real M, nonnegative real v, and natural r and N, jointLaw M v r N is a probability measure.",
+    "statement_sha256": "444dfe8b3984ac34aeb484236bc0fd7e557e9ad5b23cef4c92b3e45df3968fc7"
+  },
+  "Qatlib.Papers.PolyTransform26.ResidualCert.ResidualCert.nilpotent": {
+    "note": "In every ResidualCert, any word of length D is sent to zero by matrixWord applied to the residual matrix Ares.",
+    "statement_sha256": "28f7eef51a16cd3123a68f73721c45ecb36affef0121e51da596d78b4a01bd7c"
+  },
+  "Qatlib.Papers.PolyTransform26.ResidualCert.ResidualCert.q_const": {
+    "note": "In every ResidualCert, q evaluated on the empty word equals cConst.",
+    "statement_sha256": "4c6300db268198958d72fdf19fde4bfba2de80f1b55dee14be29c2700801c00b"
+  },
+  "Qatlib.Papers.PolyTransform26.ResidualCert.ResidualCert.q_tail": {
+    "note": "For every symbol j and word w, q on the cons word j::w equals the sum over t of pRow j t times the t-th ofLp coefficient of residualCoeff a0 Ares w.",
+    "statement_sha256": "cc92f30a7c1489aec48fafa3c0c3aed131ea8d3b3fe1eeb2a75597261393d83b"
+  },
+  "Qatlib.Papers.ProjectorQAOA26.StageStability.StageData.hermitian": {
+    "note": "For every StageData over a type with decidable equality, the conjugate transpose of cost equals cost.",
+    "statement_sha256": "ada66879b1165fd40c8aaa0b9a43dd5f328a6d20d9265e51d934530250e6a547"
+  },
+  "Qatlib.Papers.SlowHamSim26.MainComplexity.ControlAccess.hamT_unitary": {
+    "note": "For every ControlAccess object with parameters jmax and d, its hamT belongs to the unitary group on Fin jmax × Fin d.",
+    "statement_sha256": "acafae9e83e0b307435cbdde371851d0e7db39e20823e92e52de30acc6474c8d"
+  },
+  "Qatlib.Papers.SlowHamSim26.MainComplexity.DerivativeAccess.hamT_unitary": {
+    "note": "For every DerivativeAccess object with parameters Lc, Cc, and d, its hamT belongs to the unitary group on Fin Lc × Fin d.",
+    "statement_sha256": "7bdd0d0e806c8219f5c91d2bcc3a041fc54799b5193b1a83b26a5eea52d76a39"
+  },
+  "Qatlib.Papers.SlowHamSim26.MainComplexity.DerivativeAccess.hoham0_unitary": {
+    "note": "For every DerivativeAccess object with parameters Lc, Cc, and d, its hoham0 belongs to the unitary group on Fin (Cc + 1) × Fin d.",
+    "statement_sha256": "aaccacba20ad6a3530a700900373e27cc84f08b4e71eb6f297864f808ca64adc"
+  },
+  "Qatlib.Papers.SlowHamSim26.MainComplexity.DerivativeAccess.hoham1_unitary": {
+    "note": "For every DerivativeAccess object with parameters Lc, Cc, and d, its hoham1 belongs to the unitary group on Fin (Cc + 1) × Fin d.",
+    "statement_sha256": "5c3169cea6d128bbbb3a963cbd21d59a15f403f6cc96a3453c2b9414408fd5c1"
+  },
+  "Qatlib.Papers.SpectralAmp17.MainResults.SourceModel.SparseAccess.hermitian": {
+    "note": "For every sparse-access object over a finite type with decidable equality, the matrix H is Hermitian.",
+    "statement_sha256": "839696ea8d7c7558643209a091e04e75e4bc0bd8431cb9a26e984521e046468e"
+  },
+  "Qatlib.Papers.SpectralAmp17.MainResults.SourceModel.SparseAccess.maxNorm_nonneg": {
+    "note": "For every sparse-access object over a finite type with decidable equality, maxNorm is nonnegative.",
+    "statement_sha256": "4b2e11cbeeb04feb97fcf827a2c2d88b9eb11745ba7c7185175e32dc7c5d133d"
+  },
+  "Qatlib.Papers.SpectralAmp17.MainResults.SourceModel.SparseAccess.oneNorm_nonneg": {
+    "note": "For every sparse-access object over a finite type with decidable equality, oneNorm is nonnegative.",
+    "statement_sha256": "370efdb2634e6b799660fd420e311958e7f57c9958f629ecbeb5b4893c86c671"
+  },
+  "Qatlib.Papers.SpectralAmp17.MainResults.SourceModel.SparseAccess.row_sparse": {
+    "note": "For every sparse-access object and row index i, the number of nonzero entries in row i of H is at most d.",
+    "statement_sha256": "7f97c8bb0e7b23d2b77c66c016d2a383bcf2b14ceeb209237a8b1412b80ec4d8"
+  },
+  "Qatlib.Papers.StarDecompSim10.MainResults.ForestDecomposition.ListsGraph.adj_of_nbr": {
+    "note": "Under the ListsGraph relation, if the i-th sparse neighbor entry of x is some y, then x is adjacent to y in G.",
+    "statement_sha256": "d5e73654254dc88152f81569013f28b7b9321b1aa1d9e27a234bdaf6ff32d746"
+  },
+  "Qatlib.Papers.StarDecompSim10.MainResults.ForestDecomposition.ListsGraph.exists_nbr_of_adj": {
+    "note": "Under the ListsGraph relation, whenever x is adjacent to y in G, some index i has sparse neighbor entry O.nbr x i equal to some y.",
+    "statement_sha256": "d0125b9c1c740f52b568406541f1311610199b13c378c17f83bba22beb7cb3fd"
+  },
+  "Qatlib.Papers.StarDecompSim10.MainResults.ForestDecomposition.SparseOrb.nbr_row_inj": {
+    "note": "For every SparseOrb and fixed vertex x, if two sparse neighbor indices i and j both yield the same vertex y, then i = j.",
+    "statement_sha256": "9e5a6a3b6d7c2b73465c61b88f5dfbb7bb2bfa2136c5b1b7acf0382a270ed228"
+  },
+  "Qatlib.Papers.StarDecompSim10.MainResults.ForestDecomposition.SparseOrb.nbr_symm": {
+    "note": "If the sparse neighbor entry at index i for x is some y, then some index j makes the sparse neighbor entry for y equal to some x.",
+    "statement_sha256": "cfddbb6defcada6e59384851c29ce3e62849187a033e9aff753826df7e8ed769"
+  },
+  "Qatlib.Papers.ThermalDrift26.ThermalSampling.ReflectionFamily.hermitian": {
+    "note": "For every reflection family and every index j, the matrix sigma j is Hermitian.",
+    "statement_sha256": "be5c2aece3951b92bd544af7f8cede0a900f7b56c6c04038571e35cc7fb23d97"
+  },
+  "Qatlib.Papers.ThermalDrift26.ThermalSampling.ReflectionFamily.square": {
+    "note": "For every reflection family and every index j, sigma j multiplied by itself equals the identity.",
+    "statement_sha256": "ed4c01728d55f2df0895b835f1415dc663cc720a3effac28089af2c9d610fd4d"
+  },
+  "Qatlib.Papers.TrotterSuzuki14.MainResults.UncorrelatedMoments.centered_mean": {
+    "note": "Under the UncorrelatedMoments hypothesis for μ, d, and w, the integral of centeredOverlap w d k with respect to μ is zero for every natural number k.",
+    "statement_sha256": "90c0e5da546f76e01b8b24bd3559fcb974b13631ab1e0ab059e490934b2404f2"
+  },
+  "Qatlib.Papers.TrotterSuzuki14.MainResults.UncorrelatedMoments.centered_orth": {
+    "note": "Under the UncorrelatedMoments hypothesis, the integral of the product of centeredOverlap values at indices k and l is zero whenever k ≠ l.",
+    "statement_sha256": "397d54a43e6d9c46db75a7e23a2495d605f08005cedc300f7d1bc45d19d85c83"
+  },
+  "Qatlib.Papers.TrotterSuzuki14.MainResults.UncorrelatedMoments.centered_second": {
+    "note": "Under the UncorrelatedMoments hypothesis, the integral of the square of centeredOverlap w d k is 2/(d(d+1)) − 1/d² for every natural number k.",
+    "statement_sha256": "4c5743a8d669bbb0ed994441c469d08695e2e4709df323b40af4daa95ad985f3"
+  },
+  "Qatlib.Papers.TrotterSuzuki14.MainResults.UncorrelatedMoments.int_centered": {
+    "note": "Under the UncorrelatedMoments hypothesis, centeredOverlap w d k is integrable with respect to μ for every natural number k.",
+    "statement_sha256": "4712f2fa8639f68f8046b77d878c11d14299c2502a98be61fb6c022f6316abf4"
+  },
+  "Qatlib.Papers.TrotterSuzuki14.MainResults.UncorrelatedMoments.int_centered_mul": {
+    "note": "Under the UncorrelatedMoments hypothesis, the pointwise product of centeredOverlap values at any two natural-number indices is integrable with respect to μ.",
+    "statement_sha256": "e7a4044312251b0947a764d003d253ceb5efaca20335eb52adc683c2d8b13b80"
+  },
+  "Qatlib.Papers.TrotterSuzuki14.MainResults.UncorrelatedMoments.isProb": {
+    "note": "Under the UncorrelatedMoments hypothesis, the measure μ is a probability measure.",
+    "statement_sha256": "7ca3e1c56cc756905a593e055c796356fd620a8605dc51dbae4f0fb2c6793573"
+  }
+}
