@@ -36095,8 +36095,8 @@
         "paper_id": "ContourSim25"
       }
     ],
-    "statement": "theorem corrected_inner_encoding : ∀ {I : Type} [inst : Fintype I] [inst_1 : DecidableEq I] (s : ℝ),\n  ∀ U ∈ Matrix.unitaryGroup I ℂ,\n    Qatlib.Concepts.Execution.WorkspaceCP.ProjectedUnitaryEncoding\n      ((↑(Qatlib.Papers.ContourSim25.LcuCircuit.scale s))⁻¹ •\n        Qatlib.Papers.ContourSim25.LcuCircuit.sourceCombination s U)\n      (Qatlib.Concepts.BlockEncoding.LCU.select fun b => if b = true then U.conjTranspose else U)\n      (Qatlib.Concepts.BlockEncoding.LCU.prepareLift Qatlib.Papers.ContourSim25.LcuCircuit.leftAmplitude)\n      (Qatlib.Concepts.BlockEncoding.LCU.prepareLift (Qatlib.Papers.ContourSim25.LcuCircuit.rightAmplitude s))",
-    "statement_sha256": "f016e8b8115a0bb806eed48e9b2c1b7c269c6ebcd10f3120ef2b212f21154693"
+    "statement": "theorem corrected_inner_encoding : ∀ {I : Type} [inst : Fintype I] [inst_1 : DecidableEq I] (s : ℝ),\n  ∀ U ∈ 𝐔[I],\n    Qatlib.Concepts.Execution.WorkspaceCP.ProjectedUnitaryEncoding\n      ((↑(Qatlib.Papers.ContourSim25.LcuCircuit.scale s))⁻¹ •\n        Qatlib.Papers.ContourSim25.LcuCircuit.sourceCombination s U)\n      (Qatlib.Concepts.BlockEncoding.LCU.select fun b => if b = true then U.conjTranspose else U)\n      (Qatlib.Concepts.BlockEncoding.LCU.prepareLift Qatlib.Papers.ContourSim25.LcuCircuit.leftAmplitude)\n      (Qatlib.Concepts.BlockEncoding.LCU.prepareLift (Qatlib.Papers.ContourSim25.LcuCircuit.rightAmplitude s))",
+    "statement_sha256": "df69d8c0e3a7d7ed30f95bd36934d9b4579a09a16a5d948bef2124d0ecb5c917"
   },
   "Qatlib.Papers.ContourSim25.LcuCircuit.corrected_input_block_encoding": {
     "file": "QatlibQuantumSimulation/Papers/ContourSim25/LcuCircuit/CorrectedLCU.lean",
@@ -36159,8 +36159,8 @@
         "paper_id": "ContourSim25"
       }
     ],
-    "statement": "theorem phaseDiagonal_unitary : ∀ (θ : ℝ), Qatlib.Papers.ContourSim25.LcuCircuit.phaseDiagonal θ ∈ Matrix.unitaryGroup Bool ℂ",
-    "statement_sha256": "12de9c3825a197d8179f91f4eafa9cd7b1a0f513e6281a4874d2d23d12b49156"
+    "statement": "theorem phaseDiagonal_unitary : ∀ (θ : ℝ), Qatlib.Papers.ContourSim25.LcuCircuit.phaseDiagonal θ ∈ 𝐔[Bool]",
+    "statement_sha256": "2440226ebb551090a873209d4e77d4fdec014dd86cc0d3573682a87415b403a3"
   },
   "Qatlib.Papers.ContourSim25.LcuCircuit.phase_cancels": {
     "file": "QatlibQuantumSimulation/Papers/ContourSim25/LcuCircuit/PhaseCounter.lean",
@@ -36207,8 +36207,8 @@
         "paper_id": "ContourSim25"
       }
     ],
-    "statement": "theorem printedPrepare_unitary : ∀ (θ : ℝ), Qatlib.Papers.ContourSim25.LcuCircuit.printedPrepare θ ∈ Matrix.unitaryGroup Bool ℂ",
-    "statement_sha256": "ffa353e678c6b18dbb692e8053feef2239929d8f868b545723396afc92419435"
+    "statement": "theorem printedPrepare_unitary : ∀ (θ : ℝ), Qatlib.Papers.ContourSim25.LcuCircuit.printedPrepare θ ∈ 𝐔[Bool]",
+    "statement_sha256": "b435e83d20f23a5cdc067959dac70e922e2ed109880b4a1f75e56799f255dc2e"
   },
   "Qatlib.Papers.ContourSim25.LcuCircuit.printedWord_resources": {
     "file": "QatlibQuantumSimulation/Papers/ContourSim25/LcuCircuit/PhaseCounter.lean",
@@ -36319,8 +36319,8 @@
         "paper_id": "ContourSim25"
       }
     ],
-    "statement": "theorem scalarSelect_unitary : Qatlib.Papers.ContourSim25.LcuCircuit.scalarSelect ∈ Matrix.unitaryGroup Bool ℂ",
-    "statement_sha256": "3aa9a6a33b461e7dd8eb15e3fcd106295bdf7dd2196acce9a6c17873eaf40b63"
+    "statement": "theorem scalarSelect_unitary : Qatlib.Papers.ContourSim25.LcuCircuit.scalarSelect ∈ 𝐔[Bool]",
+    "statement_sha256": "6272618f640f40db4cb0460e337a9711e50311f8e7eeede4e0dc563b31cf0a44"
   },
   "Qatlib.Papers.ContourSim25.LcuCircuit.scale_pos": {
     "file": "QatlibQuantumSimulation/Papers/ContourSim25/LcuCircuit/CorrectedLCU.lean",
@@ -36415,8 +36415,8 @@
         "paper_id": "ContourSim25"
       }
     ],
-    "statement": "theorem unitary_column_normalized : ∀ {J : Type} [inst : Fintype J] [inst_1 : DecidableEq J],\n  ∀ P ∈ Matrix.unitaryGroup J ℂ, ∀ (j₀ : J), ∑ j, star (P j j₀) * P j j₀ = 1",
-    "statement_sha256": "a4cdd77582451aebe9d12799603512cda1a68036320afe369bf6193c170be068"
+    "statement": "theorem unitary_column_normalized : ∀ {J : Type} [inst : Fintype J] [inst_1 : DecidableEq J], ∀ P ∈ 𝐔[J], ∀ (j₀ : J), ∑ j, star (P j j₀) * P j j₀ = 1",
+    "statement_sha256": "6955b6e5f1e1621fbf6298c93bb2d0259e172517bc7f0d139880a1c611d1b0db"
   },
   "Qatlib.Papers.ContourSim25.LcuCircuit.unitary_prepare_bilinear_encoding": {
     "file": "QatlibQuantumSimulation/Papers/ContourSim25/LcuCircuit/PrepareSandwich.lean",
@@ -36431,8 +36431,8 @@
         "paper_id": "ContourSim25"
       }
     ],
-    "statement": "theorem unitary_prepare_bilinear_encoding : ∀ {J I : Type} [inst : Fintype J] [inst_1 : DecidableEq J] [inst_2 : Fintype I] [inst_3 : DecidableEq I]\n  (P Q : Matrix J J ℂ),\n  P ∈ Matrix.unitaryGroup J ℂ →\n    Q ∈ Matrix.unitaryGroup J ℂ →\n      ∀ (U : J → Matrix I I ℂ),\n        (∀ (j : J), U j ∈ Matrix.unitaryGroup I ℂ) →\n          ∀ (j₀ : J),\n            Qatlib.Concepts.Execution.WorkspaceCP.ProjectedUnitaryEncoding (∑ j, (star (P j j₀) * Q j j₀) • U j)\n              (Qatlib.Concepts.BlockEncoding.LCU.select U)\n              (Qatlib.Concepts.BlockEncoding.LCU.prepareLift fun j => P j j₀)\n              (Qatlib.Concepts.BlockEncoding.LCU.prepareLift fun j => Q j j₀)",
-    "statement_sha256": "563a5bf14ce491a455f6c6e397a493c4b5be4eba5e890d07c204c1793bde7284"
+    "statement": "theorem unitary_prepare_bilinear_encoding : ∀ {J I : Type} [inst : Fintype J] [inst_1 : DecidableEq J] [inst_2 : Fintype I] [inst_3 : DecidableEq I]\n  (P Q : Matrix J J ℂ),\n  P ∈ 𝐔[J] →\n    Q ∈ 𝐔[J] →\n      ∀ (U : J → Matrix I I ℂ),\n        (∀ (j : J), U j ∈ 𝐔[I]) →\n          ∀ (j₀ : J),\n            Qatlib.Concepts.Execution.WorkspaceCP.ProjectedUnitaryEncoding (∑ j, (star (P j j₀) * Q j j₀) • U j)\n              (Qatlib.Concepts.BlockEncoding.LCU.select U)\n              (Qatlib.Concepts.BlockEncoding.LCU.prepareLift fun j => P j j₀)\n              (Qatlib.Concepts.BlockEncoding.LCU.prepareLift fun j => Q j j₀)",
+    "statement_sha256": "c119c796dd56429f81f25e1f0fff1bc44106f72bef1c872efc1df2c66323f759"
   },
   "Qatlib.Papers.DenseOutSim26.FreeTruncation.Core.integral_div_rpow_bound": {
     "file": "QatlibQuantumSimulation/Papers/DenseOutSim26/FreeTruncation/Core/DenseOutput.lean",
