@@ -2,7 +2,7 @@
   "schema_version": 4,
   "libraries": [
     {
-      "repository": "Agony5757/QatlibQuantumSimulation",
+      "repository": "quantum-atlas-ai/QatlibQuantumSimulation",
       "namespace": "QatlibQuantumSimulation",
       "commit": "496a0d1bc29bac4171195e9086e463e207217e74",
       "lean_toolchain": "leanprover/lean4:v4.35.0"

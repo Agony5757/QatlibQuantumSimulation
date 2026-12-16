@@ -1,6 +1,6 @@
 # 量子模拟
 
-[English](README.md) · [规划 #1](../../issues/1) · [台账 #3](../../issues/3) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
+[English](README.md) · [规划 #1](https://github.com/quantum-atlas-ai/QatlibQuantumSimulation/issues/1) · [台账 #3](https://github.com/quantum-atlas-ai/QatlibQuantumSimulation/issues/3) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
 
 本仓研究哈密顿量模拟与算子乘积的误差控制。 [论文索引](metadata/papers.json)有 2 条登记，具体证明范围与缺口见各篇记录。
 
